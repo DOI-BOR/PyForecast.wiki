@@ -1,5 +1,5 @@
 Welcome to the PyForecast wiki!
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/Header.png)
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/Header.PNG)
 ### Version 2.0 Beta
 
 Develop and analyze high-performing seasonal streamflow forecasts using PyForecast, developed by Reclamation's Great Plains Region. PyForecast takes advantage of multi-threading and multiple processer cores to analyze thousands of forecasts in minutes using cutting edge statistical techniques. 
@@ -91,7 +91,7 @@ Additionally, users can also delete columns from the data table, if for some rea
 
 The Forecast Options Tab allows users to specify the structure and frequency of thier forecast equations. 
 
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/ForecastOptionsTabOverview.png)
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/ForecastOptionsTabOverview.PNG)
 
 To begin the process of generating forecast equations, users should fill out the "Set Options" section and click "Apply Options". At this point the program will begin generating predictors by resampling daily data into monthly and weekly datasets. When finished, the program will display a complete list of predictors in the "All Available Predictors" tree. 
 
@@ -150,21 +150,21 @@ Additionally, the user has elected to generate 6 models, by setting the 'Number 
 
 The program will create 6 identical models, each empty without any predictors in them:
 
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/modelView.png)
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/modelView.PNG)
 
 To begin, the program will attempt to add a predictor to the first model. It looks at the predictors that are currently in the model (in this case, there are not any predictors in the model yet), and it generates a list of predictors that can still be added to the model (in this case, it can potentially add any of the 6 predictors into the model). It adds each potential predictor individually, and evaluates the resulting model. In this case, adding predictor X3 maximized the skill of the model (The skill is evaluated as the Adjusted R2, though the user could have selected RMSE or Nash-Sutcliffe it they wished). The X3 predictor is added to the model. 
 
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/firstForwardStep.png)
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/firstForwardStep.PNG)
 
 Next, the program will attempt to remove a predictor from the first model. It looks at the predictors currently in the model (in this case, X3 is the only predictor in the model), and generates a list of predictors that it can potentially remove. One by one, it will remove individual predictors from the model and evaluate the resulting skill. It will not attempt to remove a predictor that was just added in the previous step (this would return the model to its original state, getting us nowhere). If removing a predictor from the model increases the skill, it will remove that predictor and continue. In this case, it will not attempt to remove the X3 predictor. 
 
 Now, the program will move on to the second model, and attempt to add a predictor to that model. It will generate a list of potential predictors to add, add each on individually, and assess the skill of each addition. The program will also check to make sure that the predictor addition does not result in a model that already exists. In this case, if the program were to add X3 to the model, then model 0002 could potentially be the same as model 0001. Therefore, it will not even consider adding X3 to the model, and will disregard it entirely. In our case, because it could not add X3, the next best predictor to add was X4. X4 is added to the second model.
 
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/secondForwardStep.png)
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/secondForwardStep.PNG)
 
 The program will continue in this manner until it can start removing predictors (that is when models start containing 2 or more predictors). For example, in the next iteration, the program might decide to add X1 to model 0001, so that model 0001 now contains the predictors X1 and X3. After it adds X1, it can now evaulate the effects of removing X3. In this case, we know that removing X3 will result in a less skillfull model because we already analyzed that possibility above. But if we were a bit further along, and the program had just added X4 to model 0001 so that now the model contained X1, X3, X4, and X6, then the predictor removals become non-trivial. In that situation, the following might happen:
 
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/moveBack.png)
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/moveBack.PNG)
 
 The program will continue to step through model additions and removals. In each iteration, a predictor is added and/or removed from each model. Sometimes the program will not add a predictor, and will just remove one. Other times it will add a predictor, and determine that it cannot remove a predictor. Eventually, the program will terminate when neither adding or removing predictors from any of the models increases the skill of that model. 
 
@@ -178,11 +178,11 @@ The program starts with an array of predictor and predictand data, for example:
 
 The program then splits the data according to the user's chosen cross-validation method. For example, if the user chose K-Fold (5 splits), the program would generate and evaluate 5 datasets:
 
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/dataSplits.png)
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/dataSplits.PNG)
 
 For each split of the dataset, the program will train a multiple regression model on the 'Training Data', and generate 6 predictions using the 'Testing Data' as model inputs. Then the program will stack the 30 predictions from the 5 datasets, and compute cross-validated statistics (Adjusted R2, RMSE, and Nash-Sutcliffe) between the actual observed inflows and the predicted inflows. 
 
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/predicted.png)
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/predicted.PNG)
 
 Actual model fitting is performed using the [Numpy Linear Algebra library](https://docs.scipy.org/doc/numpy-1.14.0/reference/generated/numpy.linalg.lstsq.html). The coefficients and intercept that are ultimately stored in the model are generated using the full set of data, not one of the split datasets. 
 
@@ -191,13 +191,13 @@ Actual model fitting is performed using the [Numpy Linear Algebra library](https
 When a user elects to generate a principal components forecast, the program evaluates each model iteration by doing the following:
 
 - Decomposing the predictor data into Principal Components
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/PCA_1.png)
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/PCA_1.PNG)
 - Determines which set of Principal Components [(PC1), (PC1,PC2), ..., (PC1, PC2, PC3, ..., PCN)] generates the most skillfull MLR model (with cross validation)
 - Recomputes the original, non-transformed model coefficients and intercept
 
 The program computes the coefficient and intercept as follows:
 
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/pcaMath.png)
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/pcaMath.PNG)
 
 ### Z Score Regression
 
@@ -219,7 +219,7 @@ We'll begin the forecast development by finding relevant datasets using the Stat
 
 Use the map to navigate the to Sun Basin, which is directly West of Augusta, MT.
 
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/bigHoleStationsTab.png)
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/bigHoleStationsTab.PNG)
 
 Using the map markers, add the USBR station GIBSON RESERVOIR. Select nearby SNOTEL stations and add them to the Stations List. Additionally, add the PRISM data for HUC 10030104, and the Nino3.4 SST Anomaly Dataset. When stations are selected, the program automatically assigns them a 'PYID' and saves thier metadata internally. If you wanted to define a custom dataset using a user-defined dataloader, you could define it on this Tab.
 
@@ -227,7 +227,7 @@ Using the map markers, add the USBR station GIBSON RESERVOIR. Select nearby SNOT
 
 Next, download the data for the datasets we selected. Navigate to the Data Tab, and download 30 years of data. 
 
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/bigHoleDataTab.png)
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/bigHoleDataTab.PNG)
 
 We now have 30 years of daily data for each dataset we specified in the stations tab. 
 
@@ -243,7 +243,7 @@ Now would also be a good point to save our forecast. Choose 'Save Forecast' from
 
 Now that we have daily data, we can process it into monthly re-sampled predictors. Navigate to the Forecast Options Tab and begin filling out the options in the 'Set Options' pane. 
 
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/bigHoleForecastOptionsTab.png)
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/bigHoleForecastOptionsTab.PNG)
 
 We'll generate April-July forecast equations on a monthly basis, So select a Forecast Period of 'April' through 'July', a forecastfrequency of 'Monthly', and start forecasts in 'January'. Additionally, we'll include an accumulated running total of precipitation from November, so set the 'Accumulate From' drop-down box to 'November'.
 
@@ -289,7 +289,7 @@ On the Regression Tab, navigate to the MLR tab, and choose 'April 01st' as the e
 
 The program will begin analyzing thousands of models using Sequential Forward Floating Selection, and will return 50 models, each with features chosen for thier impact on model skill.
 
-![Image](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/gibrMLR.png)
+![Image](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/gibrMLR.PNG)
 
 Select a model in the models list to view the forecast equation and model plots. The largest plot displays the correlation between the values predicted by the forecast equation, and the actual observed inflows. The plot on the top-right displays the time series graph of predicted inflow vs observed inflow, with the residuals in the bottom-right plot.
 
@@ -301,7 +301,7 @@ Users can also generate models using Principal Components Regression or Z-Score 
 
 Return to the Summary Tab and navigate through the 'April 01st' entry to the Forecast we just saved. Right click on the forecast and choose "Generate Current Forecast". The program will now gather the predictor data for the current year (if it exists) and generate a current water year forecast as well as a prediction interval.
 
-![Image](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/gibSummTab.png)
+![Image](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/gibSummTab.PNG)
 
 The same procedure of saving forecasts can be repeated for other regression equations developed in the Regression Tab. 
 
