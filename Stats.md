@@ -1,0 +1,84 @@
+## Statistical Methodologies
+
+PyForecast uses a variety of modern statistical concepts to generate relevant and powerful statistical models. The following section describes the major statistical concepts in detail.
+
+### Parallelized Sequential Selection
+
+When a large set of predictors exist to predict a target, it is almost always the case that a subset of the predictors will generate a more skillful model than the complete set of predictors. It is therefore in the interest of the forecaster to try a variety of predictor combinations in order to find the best regression model possible. In data science, the process of determining which variables among a set of predictors create the most skillful model is referred to as feature selection. 
+
+PyForecast uses a methodology called Parallelized Sequential Floating Selection to create well-performing regression models. The algorithm that PyForecast uses largely follows the algorithm laid out in the last two slides of [this presentation](http://research.cs.tamu.edu/prism/lectures/pr/pr_l11.pdf). The specific steps that PyForecast uses to choose predictors are laid out below:
+
+For sake of example, we'll assume that the forecaster is trying to develop an April 1st forecast equation from the following pool of 6 predictors:
+
+- X1: SNOTEL STATION 1, March 31st SWE
+- X2: SNOTEL STATION 1, March 15th SWE
+- X3: SNOTEL STATION 2, March 31st SWE
+- X4: SNOTEL STATION 2, March 15th SWE
+- X5: HUC 10030101 Accumulated Precipitaion, October 01 - March 31
+- X6: Reservoir Inflow, November Average
+
+Additionally, the user has elected to generate 6 models, by setting the 'Number of Models' parameter to 6. 
+
+The program will create 6 identical models, each empty without any predictors in them:
+
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/modelView.PNG)
+
+To begin, the program will attempt to add a predictor to the first model. It looks at the predictors that are currently in the model (in this case, there are not any predictors in the model yet), and it generates a list of predictors that can still be added to the model (in this case, it can potentially add any of the 6 predictors into the model). It adds each potential predictor individually, and evaluates the resulting model. In this case, adding predictor X3 maximized the skill of the model (The skill is evaluated as the Adjusted R2, though the user could have selected RMSE or Nash-Sutcliffe it they wished). The X3 predictor is added to the model. 
+
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/firstForwardStep.PNG)
+
+Next, the program will attempt to remove a predictor from the first model. It looks at the predictors currently in the model (in this case, X3 is the only predictor in the model), and generates a list of predictors that it can potentially remove. One by one, it will remove individual predictors from the model and evaluate the resulting skill. It will not attempt to remove a predictor that was just added in the previous step (this would return the model to its original state, getting us nowhere). If removing a predictor from the model increases the skill, it will remove that predictor and continue. In this case, it will not attempt to remove the X3 predictor. 
+
+Now, the program will move on to the second model, and attempt to add a predictor to that model. It will generate a list of potential predictors to add, add each on individually, and assess the skill of each addition. The program will also check to make sure that the predictor addition does not result in a model that already exists. In this case, if the program were to add X3 to the model, then model 0002 could potentially be the same as model 0001. Therefore, it will not even consider adding X3 to the model, and will disregard it entirely. In our case, because it could not add X3, the next best predictor to add was X4. X4 is added to the second model.
+
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/secondForwardStep.PNG)
+
+The program will continue in this manner until it can start removing predictors (that is when models start containing 2 or more predictors). For example, in the next iteration, the program might decide to add X1 to model 0001, so that model 0001 now contains the predictors X1 and X3. After it adds X1, it can now evaulate the effects of removing X3. In this case, we know that removing X3 will result in a less skillfull model because we already analyzed that possibility above. But if we were a bit further along, and the program had just added X4 to model 0001 so that now the model contained X1, X3, X4, and X6, then the predictor removals become non-trivial. In that situation, the following might happen:
+
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/moveBack.PNG)
+
+The program will continue to step through model additions and removals. In each iteration, a predictor is added and/or removed from each model. Sometimes the program will not add a predictor, and will just remove one. Other times it will add a predictor, and determine that it cannot remove a predictor. Eventually, the program will terminate when neither adding or removing predictors from any of the models increases the skill of that model. 
+
+### Multiple Linear Regression
+
+If the user is generating forecast equations using the Multiple Linear Regression section of the Regression Tab, then the program evaulates each model iteration using a standard least-squares regression of predictors against the predictand. The procedure, which incorporates cross-validation, is detailed below. 
+
+The program starts with an array of predictor and predictand data, for example:
+
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/exampleData.png)
+
+The program then splits the data according to the user's chosen cross-validation method. For example, if the user chose K-Fold (5 splits), the program would generate and evaluate 5 datasets:
+
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/dataSplits.PNG)
+
+For each split of the dataset, the program will train a multiple regression model on the 'Training Data', and generate 6 predictions using the 'Testing Data' as model inputs. Then the program will stack the 30 predictions from the 5 datasets, and compute cross-validated statistics (Adjusted R2, RMSE, and Nash-Sutcliffe) between the actual observed inflows and the predicted inflows. 
+
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/predicted.PNG)
+
+Actual model fitting is performed using the [Numpy Linear Algebra library](https://docs.scipy.org/doc/numpy-1.14.0/reference/generated/numpy.linalg.lstsq.html). The coefficients and intercept that are ultimately stored in the model are generated using the full set of data, not one of the split datasets. 
+
+### Principal Components Regression
+
+When a user elects to generate a principal components forecast, the program evaluates each model iteration by doing the following:
+
+- Decomposing the predictor data into Principal Components
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/PCA_1.PNG)
+- Determines which set of Principal Components [(PC1), (PC1,PC2), ..., (PC1, PC2, PC3, ..., PCN)] generates the most skillfull MLR model (with cross validation)
+- Recomputes the original, non-transformed model coefficients and intercept
+
+The program computes the coefficient and intercept as follows:
+
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/pcaMath.PNG)
+
+### Z Score Regression
+
+When a user elects to generate a Z-score Regression, the program evaluates each model iteration by doing the following (Largely follows the z-Score technique in the [VIPER Technical Note](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/technotes/Tech_note_statistical_techniques_in_Viper.pdf)).
+
+- Constructing the composite dataset from standardized predictor data
+- Using Linear Regression to regress the composite dataset against the predictand.
+- Returning the original, un-transformed coefficients and intercept.
+
+The statistical technique varies slightly from the VIPER procedure. PyForecast does not compute a composite index for each data type. Instead it computes one composite index using all the data, regardless of datatypes.
+
+
+[Back to Home](https://github.com/usbr/PyForecast/wiki/Home)
