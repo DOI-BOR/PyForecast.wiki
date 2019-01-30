@@ -1,4 +1,3 @@
-Welcome to the PyForecast wiki!
 ![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/Header.PNG)
 ### Version 2.0 Beta
 
