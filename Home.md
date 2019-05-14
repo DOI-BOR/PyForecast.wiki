@@ -13,6 +13,7 @@ Develop and analyze high-performing seasonal streamflow forecasts using PyForeca
     - [Regression Tab](https://github.com/usbr/PyForecast/wiki/Overview#regression-tab)
     - [Density Analysis Tab](https://github.com/usbr/PyForecast/wiki/Overview#density-analysis-tab)
 - [Statistical Methodologies](https://github.com/usbr/PyForecast/wiki/Stats)
+    - [Brute Force Selection](https://github.com/usbr/PyForecast/wiki/Stats#brute-force-model-evaluation)
     - [Parallelized Sequential Selection](https://github.com/usbr/PyForecast/wiki/Stats#parallelized-sequential-selection)
     - [Multiple Linear Regression](https://github.com/usbr/PyForecast/wiki/Stats#multiple-linear-regression)
     - [Principal Components Regression](https://github.com/usbr/PyForecast/wiki/Stats#principal-components-regression)
