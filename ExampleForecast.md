@@ -1,6 +1,6 @@
 ## Example Forecast Development
 
-The following section details the process of developing forecast equations for Inflows into Gibson Reservoir, near Augusta, MT 
+The following section details the process of developing forecast equations for Inflows into Gibson Reservoir, near Augusta, MT. 
 
 ### Find Datasets near the Sun Watershed
 
