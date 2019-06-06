@@ -12,6 +12,7 @@ Develop and analyze high-performing seasonal streamflow forecasts using PyForeca
     - [Forecast Options Tab](https://github.com/usbr/PyForecast/wiki/Overview#forecast-options-tab)
     - [Regression Tab](https://github.com/usbr/PyForecast/wiki/Overview#regression-tab)
     - [Density Analysis Tab](https://github.com/usbr/PyForecast/wiki/Overview#density-analysis-tab)
+- [Example Forecast Development](https://github.com/usbr/PyForecast/wiki/ExampleForecast)
 - [Statistical Methodologies](https://github.com/usbr/PyForecast/wiki/Stats)
     - [Brute Force Selection](https://github.com/usbr/PyForecast/wiki/Stats#brute-force-model-evaluation)
     - [Parallelized Sequential Selection](https://github.com/usbr/PyForecast/wiki/Stats#parallelized-sequential-selection)
@@ -20,7 +21,6 @@ Develop and analyze high-performing seasonal streamflow forecasts using PyForeca
     - [Z Score Regression](https://github.com/usbr/PyForecast/wiki/Stats#z-score-regression)
     - General Regression Neural Network (In Development)
     - Gaussian Process Regression (In Development)
-- [Example Forecast Development](https://github.com/usbr/PyForecast/wiki/ExampleForecast)
 - Appendices
     - [PyForecast Data Loaders](https://github.com/usbr/PyForecast/wiki/DataLoaders)
 
