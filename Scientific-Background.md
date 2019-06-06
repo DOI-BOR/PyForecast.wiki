@@ -1,1 +1,20 @@
-List of Science Methods
+- Datasets
+    - Snow Water Equivalent
+        - SNOTEL
+        - Snow Course
+        - SNODAS
+    - Precipitation
+        - Station Measurements
+        - PRISM
+        - NRCC
+    - Air Temperature
+        - Station Measurements
+        - PRISM
+        - NRCC
+    - Streamflow
+        - USGS
+        - Bureau of Reclamation
+    - Climatic Indices
+        - El Nino Southern Oscillation (ENSO)
+        - Pacific Decadal Oscillation (PDO)
+        - Palmer Drought Severity Index (PDSI)
