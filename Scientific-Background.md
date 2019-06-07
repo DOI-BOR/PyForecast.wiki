@@ -1,5 +1,9 @@
 # Datasets
-## Snow Water Equivalent
+## Snow Water Equivalent (SWE)
+Most SWE measurement data can be found at the U.S. Department of Agriculture-Natural Resources Conservation Service's (NRCS) interactive map found [here.](https://www.nrcs.usda.gov/wps/portal/wcc/home/quicklinks/imap#version=104&elements=R&networks=!&states=!&counties=!&hucs=&minElevation=&maxElevation=&elementSelectType=all&activeOnly=true&activeForecastPointsOnly=false&hucLabels=false&hucIdLabels=false&hucParameterLabels=false&stationLabels=&overlays=&hucOverlays=&basinOpacity=100&basinNoDataOpacity=100&basemapOpacity=100&maskOpacity=0&mode=data&openSections=dataElement,parameter,date,basin,elements,location,networks&controlsOpen=true&popup=&popupMulti=&base=esriNgwm&displayType=station&basinType=6&dataElement=WTEQ&depth=-8&parameter=PCTMED&frequency=DAILY&duration=I&customDuration=1&dayPart=E&year=2019&month=6&day=6&monthPart=E&forecastPubMonth=6&forecastPubDay=1&forecastExceedance=50&seqColor=1&divColor=3&scaleType=D&scaleMin=&scaleMax=&referencePeriodType=POR&referenceBegin=1981&referenceEnd=2010&minimumYears=20&hucAssociations=true&lat=50.26&lon=-119.99&zoom=4.0)
+
+Automated and manual SWE measurements are taken throughout the western United States.  The following sections describe these measurements.
+
 ### SNOTEL
 The SNOTEL network is maintained by the U.S. Department of Agriculture-Natural Resources Conservation Service (NRCS). 
  SNOTEL monitors snowpack, precipitation, air temperature, and soil moisture in mountainous areas. These data are frequently used in statistically based forecasts.
@@ -8,6 +12,14 @@ The primary measurement from SNOTEL sites used for forecasting snowmelt-dominate
 
 [Automated Snow Monitoring-Natural Resources Conservation Service](https://www.wcc.nrcs.usda.gov/about/mon_automate.html)
 ### Snow Course
+NRCS also measures snowpack manually throughout the western United States at a number of locations.  Snow course measurements comprise a series of snowpack samples at a recurring interval, typically on or around the first of the month.  More information regarding snow courses can be found at:
+
+[Manual Snow Monitoring: Natural Resources Conservation Service](https://www.wcc.nrcs.usda.gov/about/mon_manual.html)
+
+Some state agencies also perform snow surveys, including: 
+
+[California](https://water.ca.gov/Programs/Flood-Management/Flood-Data/Snow-Surveys)
+
 ### SNODAS
 ## Precipitation
 ### Station Measurements
