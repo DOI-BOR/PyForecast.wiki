@@ -11,6 +11,9 @@ The SNOTEL network is maintained by the U.S. Department of Agriculture-Natural R
 The primary measurement from SNOTEL sites used for forecasting snowmelt-dominated basins is snow water equivalent (SWE).  SWE measures the water content of the snowpack.
 
 [Automated Snow Monitoring-Natural Resources Conservation Service](https://www.wcc.nrcs.usda.gov/about/mon_automate.html)
+
+British Columbia also collects automated snow measurements, which can be found [here.](https://www2.gov.bc.ca/gov/content/environment/air-land-water/water/water-science-data/water-data-tools/snow-survey-data/automated-snow-weather-station-data)
+
 ### Snow Course
 NRCS also measures snowpack manually throughout the western United States at a number of locations.  Snow course measurements comprise a series of snowpack samples at a recurring interval, typically on or around the first of the month.  More information regarding snow courses can be found at:
 
@@ -19,6 +22,7 @@ NRCS also measures snowpack manually throughout the western United States at a n
 Some state agencies also perform snow surveys, including: 
 
 [California](https://water.ca.gov/Programs/Flood-Management/Flood-Data/Snow-Surveys)
+[British Columbia](https://www2.gov.bc.ca/gov/content/environment/air-land-water/water/water-science-data/water-data-tools/snow-survey-data)
 
 ### SNODAS
 ## Precipitation
