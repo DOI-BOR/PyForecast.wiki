@@ -6,9 +6,38 @@ PyForecast uses a variety of modern statistical concepts to generate relevant an
 
 PyForecast builds upon the techniques described in [(Garen, 1992).](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/Garen_JWRPM_1992.pdf) Garen described four key improvements to statistical forecasting at the time:
 1. Basing the regression model only on data known at forecast time (no future data);
-2. principal components regression;
+2. [principal components regression](https://github.com/usbr/PyForecast/wiki/Stats/_edit#principal-components-regression);
 3. cross validation; and
-4. systematic searching for optimal or near-optimal combinations of variables.
+4. [systematic searching](https://github.com/usbr/PyForecast/wiki/Stats#parallelized-sequential-selection) for optimal or near-optimal combinations of variables.
+
+These areas are described in further detail below.
+
+More recent improvements to statistical seasonal forecasting are described in [(Perkins, Pagano, and Garen, 2009).](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/Perkins_Pagano_Garen_JSWC_2009.pdf).  This included the use of [z-score regression.](https://github.com/usbr/PyForecast/wiki/Stats/_edit#z-score-regression)
+
+### Multiple Linear Regression
+
+### Principal Components Regression
+
+When a user elects to generate a principal components forecast, the program evaluates each model iteration by doing the following:
+
+- Decomposing the predictor data into Principal Components
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/PCA_1.PNG)
+- Determines which set of Principal Components [(PC1), (PC1,PC2), ..., (PC1, PC2, PC3, ..., PCN)] generates the most skillfull MLR model (with cross validation)
+- Recomputes the original, non-transformed model coefficients and intercept
+
+The program computes the coefficient and intercept as follows:
+
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/pcaMath.PNG)
+
+### Z Score Regression
+
+When a user elects to generate a Z-score Regression, the program evaluates each model iteration by doing the following (Largely follows the z-Score technique in the [VIPER Technical Note](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/technotes/Tech_note_statistical_techniques_in_Viper.pdf)).
+
+- Constructing the composite dataset from standardized predictor data
+- Using Linear Regression to regress the composite dataset against the predictand.
+- Returning the original, un-transformed coefficients and intercept.
+
+The statistical technique varies slightly from the VIPER procedure. PyForecast does not compute a composite index for each data type. Instead it computes one composite index using all the data, regardless of datatypes.
 
 ### Parallelized Sequential Selection
 
@@ -71,28 +100,6 @@ For each split of the dataset, the program will train a multiple regression mode
 
 Actual model fitting is performed using the [Numpy Linear Algebra library](https://docs.scipy.org/doc/numpy-1.14.0/reference/generated/numpy.linalg.lstsq.html). The coefficients and intercept that are ultimately stored in the model are generated using the full set of data, not one of the split datasets. 
 
-### Principal Components Regression
-
-When a user elects to generate a principal components forecast, the program evaluates each model iteration by doing the following:
-
-- Decomposing the predictor data into Principal Components
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/PCA_1.PNG)
-- Determines which set of Principal Components [(PC1), (PC1,PC2), ..., (PC1, PC2, PC3, ..., PCN)] generates the most skillfull MLR model (with cross validation)
-- Recomputes the original, non-transformed model coefficients and intercept
-
-The program computes the coefficient and intercept as follows:
-
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/pcaMath.PNG)
-
-### Z Score Regression
-
-When a user elects to generate a Z-score Regression, the program evaluates each model iteration by doing the following (Largely follows the z-Score technique in the [VIPER Technical Note](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/technotes/Tech_note_statistical_techniques_in_Viper.pdf)).
-
-- Constructing the composite dataset from standardized predictor data
-- Using Linear Regression to regress the composite dataset against the predictand.
-- Returning the original, un-transformed coefficients and intercept.
-
-The statistical technique varies slightly from the VIPER procedure. PyForecast does not compute a composite index for each data type. Instead it computes one composite index using all the data, regardless of datatypes.
-
+### Cross-Validation
 
 [Back to Home](https://github.com/usbr/PyForecast/wiki/Home)
