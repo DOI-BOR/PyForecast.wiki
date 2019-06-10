@@ -19,6 +19,15 @@ More recent improvements to statistical seasonal forecasting are described in [(
 
 ### Multiple Linear Regression
 
+If the user is generating forecast equations using the Multiple Linear Regression section of the Regression Tab, then the program evaulates each model iteration using a standard least-squares regression of predictors against the predictand. The procedure, which incorporates cross-validation, is detailed below. 
+
+The program starts with an array of predictor and predictand data, for example:
+
+![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/exampleData.png)
+
+The program then splits the data according to the user's chosen [cross-validation](https://github.com/usbr/PyForecast/wiki/Stats/_edit#cross-validation) method. 
+Actual model fitting is performed using the [Numpy Linear Algebra library](https://docs.scipy.org/doc/numpy-1.14.0/reference/generated/numpy.linalg.lstsq.html). The coefficients and intercept that are ultimately stored in the model are generated using the full set of data, not one of the split datasets. 
+
 ### Principal Components Regression
 
 When a user elects to generate a principal components forecast, the program evaluates each model iteration by doing the following:
@@ -85,24 +94,13 @@ The brute force method for finding well performing models simply takes all the p
 
 Due to the exponential growth of the number of possible predictor combinations, this method is not recommended for finding acceptable models given a large amount of possible predictors. As an example, a brute force run using 5, 10, and 20 predictors would result in 31, 1023, and 1048575 possible combinations of predictors respectively and each one of these combinations will be evaluated by the brute force method if selected. Although the software will take some time to evaluate all the models, it will only keep a running record of the best performing models based on the number of models the user specifies before running the selected regression algorithm.
 
-### Multiple Linear Regression
-
-If the user is generating forecast equations using the Multiple Linear Regression section of the Regression Tab, then the program evaulates each model iteration using a standard least-squares regression of predictors against the predictand. The procedure, which incorporates cross-validation, is detailed below. 
-
-The program starts with an array of predictor and predictand data, for example:
-
-![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/exampleData.png)
-
-The program then splits the data according to the user's chosen cross-validation method. For example, if the user chose K-Fold (5 splits), the program would generate and evaluate 5 datasets:
+### Cross-Validation
+For example, if the user chose K-Fold (5 splits), the program would generate and evaluate 5 datasets:
 
 ![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/dataSplits.PNG)
 
 For each split of the dataset, the program will train a multiple regression model on the 'Training Data', and generate 6 predictions using the 'Testing Data' as model inputs. Then the program will stack the 30 predictions from the 5 datasets, and compute cross-validated statistics (Adjusted R2, RMSE, and Nash-Sutcliffe) between the actual observed inflows and the predicted inflows. 
 
 ![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/predicted.PNG)
-
-Actual model fitting is performed using the [Numpy Linear Algebra library](https://docs.scipy.org/doc/numpy-1.14.0/reference/generated/numpy.linalg.lstsq.html). The coefficients and intercept that are ultimately stored in the model are generated using the full set of data, not one of the split datasets. 
-
-### Cross-Validation
 
 [Back to Home](https://github.com/usbr/PyForecast/wiki/Home)
