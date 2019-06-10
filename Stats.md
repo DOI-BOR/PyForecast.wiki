@@ -4,7 +4,11 @@ PyForecast uses a variety of modern statistical concepts to generate relevant an
 
 ### Background
 
-PyForecast builds upon the techniques described in [(Garen, 1992).](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/Garen_JWRPM_1992.pdf)
+PyForecast builds upon the techniques described in [(Garen, 1992).](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/Garen_JWRPM_1992.pdf) Garen described four key improvements to statistical forecasting at the time:
+1. Basing the regression model only on data known at forecast time (no future data);
+2. principal components regression;
+3. cross validation; and
+4. systematic searching for optimal or near-optimal combinations of variables.
 
 ### Parallelized Sequential Selection
 
