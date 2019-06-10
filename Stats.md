@@ -3,16 +3,19 @@
 PyForecast uses a variety of modern statistical concepts to generate relevant and powerful statistical models. The following section describes the major statistical concepts in detail.
 
 ### Background
+The general principle in developing a seasonal, statistically-based streamflow volume forecast is to use a [multiple linear regression](https://github.com/usbr/PyForecast/wiki/Stats/_edit#multiple-linear-regression) model relating current climatic information, such as snowpack, accumulated precipitation and streamflow, air temperature, and climatic indices to future accumulated streamflow at a given point, for a specified period of time.  In the Western United States, accumulated snowpack in the winter and spring can be highly correlated to snowmelt runoff.
+
+For example, a multiple linear regression model may relate April 1 snowpack measurements, March 1-March 31 accumulated streamflow, and April 1 El Nino Southern Oscillation Indices to April 1 through July 31 streamflow at a given point.  A forecast for future April through July streamflow is created on April 1 by using the current measurements for these variables in the multiple linear regression model to develop a median forecast.  The uncertainty distribution associated with the multiple linear regression model typically describes the forecast uncertainty.
 
 PyForecast builds upon the techniques described in [(Garen, 1992).](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/Garen_JWRPM_1992.pdf) Garen described four key improvements to statistical forecasting at the time:
 1. Basing the regression model only on data known at forecast time (no future data);
 2. [principal components regression](https://github.com/usbr/PyForecast/wiki/Stats/_edit#principal-components-regression);
-3. cross validation; and
+3. [Cross-validation](https://github.com/usbr/PyForecast/wiki/Stats/_edit#cross-validation); and
 4. [systematic searching](https://github.com/usbr/PyForecast/wiki/Stats#parallelized-sequential-selection) for optimal or near-optimal combinations of variables.
 
 These areas are described in further detail below.
 
-More recent improvements to statistical seasonal forecasting are described in [(Perkins, Pagano, and Garen, 2009).](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/Perkins_Pagano_Garen_JSWC_2009.pdf).  This included the use of [z-score regression.](https://github.com/usbr/PyForecast/wiki/Stats/_edit#z-score-regression)
+More recent improvements to statistical seasonal forecasting are described in [(Perkins, Pagano, and Garen, 2009)](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/Perkins_Pagano_Garen_JSWC_2009.pdf).  This included the use of [z-score regression.](https://github.com/usbr/PyForecast/wiki/Stats/_edit#z-score-regression)
 
 ### Multiple Linear Regression
 
