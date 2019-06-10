@@ -2,6 +2,10 @@
 
 PyForecast uses a variety of modern statistical concepts to generate relevant and powerful statistical models. The following section describes the major statistical concepts in detail.
 
+### Background
+
+PyForecast builds upon the techniques described in [(Garen, 1992).](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/Garen_JWRPM_1992.pdf)
+
 ### Parallelized Sequential Selection
 
 When a large set of predictors exist to predict a target, it is almost always the case that a subset of the predictors will generate a more skillful model than the complete set of predictors. It is therefore in the interest of the forecaster to try a variety of predictor combinations in order to find the best regression model possible. In data science, the process of determining which variables among a set of predictors create the most skillful model is referred to as feature selection. 
