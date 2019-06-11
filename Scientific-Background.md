@@ -55,3 +55,8 @@ _ENSO impacts to U.S. winter jet stream and climate.  From [(NOAA, 2019).](https
 
 ### Pacific Decadal Oscillation (PDO)
 ### Palmer Drought Severity Index (PDSI)
+## References
+[Dai, Aiguo & National Center for Atmospheric Research Staff (Eds)](https://climatedataguide.ucar.edu/climate-data/palmer-drought-severity-index-pdsi). Last modified 12 Jul 2017. "The Climate Data Guide: Palmer Drought Severity Index (PDSI)." Retrieved from https://climatedataguide.ucar.edu/climate-data/palmer-drought-severity-index-pdsi.
+
+Lindsay, R. (2017, September 18). How El Niño and La Niña affect the winter jet stream and U.S. climate. Retrieved June 11, 2019, from https://www.climate.gov/news-features/featured-images/how-el-ni%C3%B1o-and-la-ni%C3%B1a-affect-winter-jet-stream-and-us-climate
+
