@@ -45,6 +45,9 @@ Each of Reclamation's regions maintains its own streamflow database.
 
   
 ## Climatic Indices
-### El Nino Southern Oscillation (ENSO)
+### El Niño Southern Oscillation (ENSO)
+
+Indicators of the ENSO have shown value in forecasting in the Western United States [(NRCS, 2011)](https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba). ENSO has been shown to impact winter precipitation and air temperature, with general patterns shown in the figure below. Typically, La Niña years result in colder, wetter winters for Montana and Wyoming, and El Niño years result in warmer, drier winters in the Bighorn Basin. 
+
 ### Pacific Decadal Oscillation (PDO)
 ### Palmer Drought Severity Index (PDSI)
