@@ -47,7 +47,11 @@ Each of Reclamation's regions maintains its own streamflow database.
 ## Climatic Indices
 ### El Niño Southern Oscillation (ENSO)
 
-Indicators of the ENSO have shown value in forecasting in the Western United States [(NRCS, 2011)](https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba). ENSO has been shown to impact winter precipitation and air temperature, with general patterns shown in the figure below. Typically, La Niña years result in colder, wetter winters for Montana and Wyoming, and El Niño years result in warmer, drier winters in the Bighorn Basin. 
+Indicators of the ENSO have shown value in forecasting in the Western United States [(NRCS, 2011)](https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba). ENSO has been shown to impact winter precipitation and air temperature, with general patterns shown in the figure below. Typically, La Niña years result in colder, wetter winters for the Northwest, and El Niño years result in wetter winters in Southwest and warmer winters in the Northwest. These impacts may result in snowpack accumulation trends for Western US basins.
+
+![From NOAA, 2019.](https://github.com/usbr/PyForecast/blob/master/Resources/Documentation/Pictures/elnino.jpg)
+
+_ENSO impacts to U.S. winter jet stream and climate.  From [(NOAA, 2019).](https://www.climate.gov/news-features/featured-images/how-el-ni%C3%B1o-and-la-ni%C3%B1a-affect-winter-jet-stream-and-us-climate)_
 
 ### Pacific Decadal Oscillation (PDO)
 ### Palmer Drought Severity Index (PDSI)
