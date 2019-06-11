@@ -26,6 +26,8 @@ Some state agencies also perform snow surveys, including:
 [British Columbia](https://www2.gov.bc.ca/gov/content/environment/air-land-water/water/water-science-data/water-data-tools/snow-survey-data)
 
 ### SNODAS
+SNODAS is a gridded product which blends remotely sensed and modeled snowpack data, as described in [(Carroll et al., 2006).](https://www.nohrsc.noaa.gov/technology/pdf/WSC_2006.pdf) PyForecast currently does not have the ability to incorporate SNODAS data in its forecasts.  The State of Colorado's [CDSS](http://snodas.cdss.state.co.us/app/index.html) processes SNODAS grids in a manner suitable for PyForecast ingestion.
+
 ## Precipitation
 ### Station Measurements
 ### PRISM
@@ -53,7 +55,10 @@ Indicators of the ENSO have shown value in forecasting in the Western United Sta
 
 _ENSO impacts to U.S. winter jet stream and climate.  From [(NOAA, 2019).](https://www.climate.gov/news-features/featured-images/how-el-ni%C3%B1o-and-la-ni%C3%B1a-affect-winter-jet-stream-and-us-climate)_
 
-### Pacific Decadal Oscillation (PDO)
+### Arctic Oscillation (AO)
+
+### Madden-Julian Oscillation (MJO)
+
 ### Palmer Drought Severity Index (PDSI)
 PDSI is a general indicator of how wet or dry a region is over long-term periods.  It is based on temperature data and a water balance model.  According to [Dai, Aiguo & National Center for Atmospheric Research Staff (Eds), 2017](https://climatedataguide.ucar.edu/climate-data/palmer-drought-severity-index-pdsi) "Monthly PDSI values do not capture droughts on time scales less than about 12 months."
 
