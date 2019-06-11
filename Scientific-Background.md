@@ -26,7 +26,7 @@ Some state agencies also perform snow surveys, including:
 [British Columbia](https://www2.gov.bc.ca/gov/content/environment/air-land-water/water/water-science-data/water-data-tools/snow-survey-data)
 
 ### SNODAS
-SNODAS is a gridded product which blends remotely sensed and modeled snowpack data, as described in [(Carroll et al., 2006).](https://www.nohrsc.noaa.gov/technology/pdf/WSC_2006.pdf) PyForecast currently does not have the ability to incorporate SNODAS data in its forecasts.  The State of Colorado's [CDSS](http://snodas.cdss.state.co.us/app/index.html) processes SNODAS grids in a manner suitable for PyForecast ingestion.
+[SNODAS](https://www.nohrsc.noaa.gov/nsa/) is a gridded product which blends remotely sensed and modeled snowpack data, as described in [(Carroll et al., 2006).](https://www.nohrsc.noaa.gov/technology/pdf/WSC_2006.pdf) PyForecast currently does not have the ability to incorporate SNODAS data in its forecasts.  The State of Colorado's [CDSS](http://snodas.cdss.state.co.us/app/index.html) processes SNODAS grids in a manner suitable for PyForecast ingestion.
 
 ## Precipitation
 ### Station Measurements
