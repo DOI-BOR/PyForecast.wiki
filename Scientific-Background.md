@@ -39,7 +39,7 @@ Some state agencies also perform snow surveys, including:
 ### Bureau of Reclamation
 Each of Reclamation's regions maintains its own streamflow database.  
 
-[Great Plains Region](https://www.usbr.gov/gp/hydromet/)
+[Great Plains Region](https://www.usbr.gov/gp/hydromet/)-Reclamation typically forecasts inflows to its reservoirs.  Great Plains region calculates [daily reservoir inflow](https://www.usbr.gov/gp/hydromet/inflow.html) using a mass-balance approach, where inflow is equal to daily outflow minus daily change in reservoir storage. Therefore, calculated reservoir inflow is net gain, including evaporation and reservoir seepage.  
 
 [Pacific Northwest Region](https://www.usbr.gov/pn/hydromet/select.html)
 
