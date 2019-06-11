@@ -55,6 +55,11 @@ _ENSO impacts to U.S. winter jet stream and climate.  From [(NOAA, 2019).](https
 
 ### Pacific Decadal Oscillation (PDO)
 ### Palmer Drought Severity Index (PDSI)
+PDSI is a general indicator of how wet or dry a region is over long-term periods.  It is based on temperature data and a water balance model.  According to [Dai, Aiguo & National Center for Atmospheric Research Staff (Eds), 2017](https://climatedataguide.ucar.edu/climate-data/palmer-drought-severity-index-pdsi) "Monthly PDSI values do not capture droughts on time scales less than about 12 months."
+
+### Standardized Precipitation Index (SPI)
+[Information regarding SPI can be found here.](https://climatedataguide.ucar.edu/climate-data/standardized-precipitation-evapotranspiration-index-spei)
+
 ## References
 [Dai, Aiguo & National Center for Atmospheric Research Staff (Eds)](https://climatedataguide.ucar.edu/climate-data/palmer-drought-severity-index-pdsi). Last modified 12 Jul 2017. "The Climate Data Guide: Palmer Drought Severity Index (PDSI)." Retrieved from https://climatedataguide.ucar.edu/climate-data/palmer-drought-severity-index-pdsi.
 
