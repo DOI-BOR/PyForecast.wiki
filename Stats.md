@@ -1,11 +1,11 @@
-## Statistical Methodologies
+# Statistical Methodologies
 
 PyForecast uses a variety of modern statistical concepts to generate relevant and powerful statistical models. The following section describes the major statistical concepts in detail.
 
-### Background
+## Background
 The general principle in developing a seasonal, statistically-based streamflow volume forecast is to use a [multiple linear regression](https://github.com/usbr/PyForecast/wiki/Stats/_edit#multiple-linear-regression) model relating current climatic information, such as snowpack, accumulated precipitation and streamflow, air temperature, and climatic indices to future accumulated streamflow at a given point, for a specified period of time.  In the Western United States, accumulated snowpack in the winter and spring can be highly correlated to snowmelt runoff.
 
-For example, a multiple linear regression model may relate April 1 snowpack measurements, March 1-March 31 accumulated streamflow, and April 1 El Nino Southern Oscillation Indices to April 1 through July 31 streamflow at a given point.  A forecast for future April through July streamflow is created on April 1 by using the current measurements for these variables in the multiple linear regression model to develop a median forecast.  The [uncertainty distribution](https://github.com/usbr/PyForecast/wiki/Uncertainty) associated with the multiple linear regression model typically describes the forecast uncertainty.
+For example, a multiple linear regression model may relate April 1 snowpack measurements, March 1 through March 31 accumulated streamflow, and April 1 El Nino Southern Oscillation Indices to April 1 through July 31 streamflow at a given point.  A forecast for future April through July streamflow is created on April 1 by using the current measurements for these variables in the multiple linear regression model to develop a median forecast.  The [uncertainty distribution](https://github.com/usbr/PyForecast/wiki/Uncertainty) associated with the multiple linear regression model typically describes the forecast uncertainty.
 
 PyForecast builds upon the techniques described in [(Garen, 1992).](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/Garen_JWRPM_1992.pdf) Garen described four key improvements to statistical forecasting at the time:
 1. Basing the regression model only on data known at forecast time (no future data);
@@ -17,7 +17,7 @@ These areas are described in further detail below.
 
 More recent improvements to statistical seasonal forecasting are described in [(Perkins, Pagano, and Garen, 2009)](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/Perkins_Pagano_Garen_JSWC_2009.pdf).  This included the use of [z-score regression.](https://github.com/usbr/PyForecast/wiki/Stats/_edit#z-score-regression)
 
-### Multiple Linear Regression
+## Multiple Linear Regression
 
 According to [(Rencher and Schaalje, 2008)](http://www.utstat.toronto.edu/~brunner/books/LinearModelsInStatistics.pdf), a linear regression model describes the relationship between a dependent or response variable and an independent or predictor variable. Key assumptions of linear regression are that the model is linear, and certain assumptions about error distributions.  
 
@@ -34,7 +34,7 @@ The program starts with an array of predictor and predictand data, for example:
 The program then splits the data according to the user's chosen [cross-validation](https://github.com/usbr/PyForecast/wiki/Stats/_edit#cross-validation) method. 
 Actual model fitting is performed using the [Numpy Linear Algebra library](https://docs.scipy.org/doc/numpy-1.14.0/reference/generated/numpy.linalg.lstsq.html). The coefficients and intercept that are ultimately stored in the model are generated using the full set of data, not one of the split datasets. 
 
-### Principal Components Regression
+## Principal Components Regression
 According to [(Helsel and Hirsch, 2002)](http://water.usgs.gov/pubs/twri/twri4a3/):
 
 _Principal components are linear combinations of the p original variables which form a new set of variables or axes. These new axes are uncorrelated with one another, and have the property that the first principal component is the axis that explains more of the variance of the data than any other axis. The second principal component explains more of the remaining variance than any other axis which is uncorrelated with (orthogonal to) the first. The resulting p axes are thus_
@@ -53,7 +53,7 @@ The program computes the coefficient and intercept as follows:
 
 ![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/pcaMath.PNG)
 
-### Z Score Regression
+## Z Score Regression
 Z-score regression creates composite predictor variables for [multiple linear regression](https://github.com/usbr/PyForecast/wiki/Stats#multiple-linear-regression) by scaling individual predictors by the mean and standard deviation, and weighting the individuals by the coefficient of determination (r-squared). This method allows for the use of stations with missing data within the historical record.  PyForecast's implementation of Z-score regression appears below. 
 
 When a user elects to generate a Z-score Regression, the program evaluates each model iteration by doing the following (Largely follows the z-Score technique in the [VIPER Technical Note](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/technotes/Tech_note_statistical_techniques_in_Viper.pdf)).
@@ -64,7 +64,7 @@ When a user elects to generate a Z-score Regression, the program evaluates each 
 
 The statistical technique varies slightly from the VIPER procedure. PyForecast does not compute a composite index for each data type. Instead it computes one composite index using all the data, regardless of datatypes.
 
-### Parallelized Sequential Selection
+## Parallelized Sequential Selection
 
 When a large set of predictors exist to predict a target, it is almost always the case that a subset of the predictors will generate a more skillful model than the complete set of predictors. It is therefore in the interest of the forecaster to try a variety of predictor combinations in order to find the best regression model possible. In data science, the process of determining which variables among a set of predictors create the most skillful model is referred to as feature selection. 
 
@@ -101,23 +101,34 @@ The program will continue in this manner until it can start removing predictors 
 
 The program will continue to step through model additions and removals. In each iteration, a predictor is added and/or removed from each model. Sometimes the program will not add a predictor, and will just remove one. Other times it will add a predictor, and determine that it cannot remove a predictor. Eventually, the program will terminate when neither adding or removing predictors from any of the models increases the skill of that model. 
 
-### Brute Force Model Evaluation
+## Brute Force Model Evaluation
 
 The brute force method for finding well performing models simply takes all the possible combinations of predictors, evaluates each one, and keeps the best performing models based on the user-defined performance metric. As an example, a predictor set comprised of datasets A and B would yield 3 possible combinations comprised of A, B, and AB. The number of possible predictor combinations is a combinatorics problem which can be simplified with the equation X=2<sup>n</sup>-1 where n is the number of predictors and X is the number of unique combinations of predictors. 
 
 Due to the exponential growth of the number of possible predictor combinations, this method is not recommended for finding acceptable models given a large amount of possible predictors. As an example, a brute force run using 5, 10, and 20 predictors would result in 31, 1023, and 1048575 possible combinations of predictors respectively and each one of these combinations will be evaluated by the brute force method if selected. Although the software will take some time to evaluate all the models, it will only keep a running record of the best performing models based on the number of models the user specifies before running the selected regression algorithm.
 
-### Cross-Validation
+## Cross-Validation
 For example, if the user chose K-Fold (5 splits), the program would generate and evaluate 5 datasets:
 
 ![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/dataSplits.PNG)
 
-For each split of the dataset, the program will train a multiple regression model on the 'Training Data', and generate 6 predictions using the 'Testing Data' as model inputs. Then the program will stack the 30 predictions from the 5 datasets, and compute cross-validated statistics (Adjusted R2, RMSE, and Nash-Sutcliffe) between the actual observed inflows and the predicted inflows. 
+For each split of the dataset, the program will train a multiple regression model on the 'Training Data', and generate 6 predictions using the 'Testing Data' as model inputs. Then the program will stack the 30 predictions from the 5 datasets, and compute cross-validated statistics ([Adjusted R2](https://github.com/usbr/PyForecast/wiki/Stats/_edit#cross-validated-adjusted-r-squared), [RMSE](https://github.com/usbr/PyForecast/wiki/Stats/_edit#root-mean-squared-error), and [Nash-Sutcliffe](https://github.com/usbr/PyForecast/wiki/Stats/_edit#cross-validated-adjusted-nash-sutcliffe-efficiency)) between the actual observed inflows and the predicted inflows. 
 
 ![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/predicted.PNG)
 
-### Data Transformations
+## Data Transformations
 
 No data transformations are currently used or available within PyForecast.  According to [(Pagano et al., 2009)](http://www.jswconline.org/cgi/doi/10.2489/jswc.64.1.15A), transformations may be useful for "nonlinear relation between predictor and predictand or in the case of heteroscedasticity in the error distribution." Data transformations are anticipated in future iterations of the PyForecast software.
 
+## Model skill metrics
+
+### Cross-validated, adjusted R-squared
+
+### Cross-validated, adjusted Nash-Sutcliffe Efficiency
+
+### Root mean squared error
+
+
+
 [Back to Home](https://github.com/usbr/PyForecast/wiki/Home)
+
