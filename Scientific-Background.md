@@ -47,6 +47,8 @@ Each of Reclamation's regions maintains its own streamflow database.
 
   
 ## Climatic Indices and Teleconnections
+A number of teleconnections impact weather in the Western U.S., and may prove useful for seasonal statistical forecasting.  Indices of the El Niño Southern Oscillation have been shown to provide predictive skill in the Klamath basin in Oregon [(Kennedy et al., 2009).](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.177.2614&rep=rep1&type=pdf) Brief descriptions of teleconnections and indices pertinent to Western U.S. weather and climate appear below.
+
 ### El Niño Southern Oscillation (ENSO)
 
 Indicators of the ENSO have shown value in forecasting in the Western United States [(NRCS, 2011)](https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba). ENSO has been shown to impact winter precipitation and air temperature, with general patterns shown in the figure below. Typically, La Niña years result in colder, wetter winters for the Northwest, and El Niño years result in wetter winters in Southwest and warmer winters in the Northwest. These impacts may result in snowpack accumulation trends for Western US basins.
@@ -74,6 +76,8 @@ PDSI is a general indicator of how wet or dry a region is over long-term periods
 
 ## References
 [Dai, Aiguo & National Center for Atmospheric Research Staff (Eds)](https://climatedataguide.ucar.edu/climate-data/palmer-drought-severity-index-pdsi). Last modified 12 Jul 2017. "The Climate Data Guide: Palmer Drought Severity Index (PDSI)." Retrieved from https://climatedataguide.ucar.edu/climate-data/palmer-drought-severity-index-pdsi.
+
+Kennedy, A. M., Garen, D. C., & Koch, R. W. (2009). The association between climate teleconnection indices and Upper Klamath seasonal streamflow: Trans-Niño Index. Hydrological Processes, 23(7), 973–984. https://doi.org/10.1002/hyp.7200
 
 Lindsay, R. (2017, September 18). How El Niño and La Niña affect the winter jet stream and U.S. climate. Retrieved June 11, 2019, from https://www.climate.gov/news-features/featured-images/how-el-ni%C3%B1o-and-la-ni%C3%B1a-affect-winter-jet-stream-and-us-climate
 
