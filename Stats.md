@@ -103,4 +103,8 @@ For each split of the dataset, the program will train a multiple regression mode
 
 ![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/predicted.PNG)
 
+### Data Transformations
+
+No data transformations are currently used or available within PyForecast.  According to [(Pagano et al., 2009)](http://www.jswconline.org/cgi/doi/10.2489/jswc.64.1.15A), transformations may be useful for "nonlinear relation between predictor and predictand or in the case of heteroscedasticity in the error distribution." Data transformations are anticipated in future iterations of the PyForecast software.
+
 [Back to Home](https://github.com/usbr/PyForecast/wiki/Home)
