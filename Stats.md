@@ -35,6 +35,12 @@ The program then splits the data according to the user's chosen [cross-validatio
 Actual model fitting is performed using the [Numpy Linear Algebra library](https://docs.scipy.org/doc/numpy-1.14.0/reference/generated/numpy.linalg.lstsq.html). The coefficients and intercept that are ultimately stored in the model are generated using the full set of data, not one of the split datasets. 
 
 ### Principal Components Regression
+According to [(Helsel and Hirsch, 2002)](http://water.usgs.gov/pubs/twri/twri4a3/):
+
+_Principal components are linear combinations of the p original variables which form a new set of variables or axes. These new axes are uncorrelated with one another, and have the property that the first principal component is the axis that explains more of the variance of the data than any other axis. The second principal component explains more of the remaining variance than any other axis which is uncorrelated with (orthogonal to) the first. The resulting p axes are thus_
+_Graphical Data Analysis new "variables", the first few of which often explain the major patterns of the data in multivariate space. The remaining principal components may be treated as residuals, measuring the "lack of fit" of observations along the first few axes._
+
+PyForecast uses principal components to create orthogonal variables from the highly correlated predictor variables available for forecasting, such as [snow water equivalent](https://github.com/usbr/PyForecast/wiki/Scientific-Background#snow-water-equivalent-swe) measurements throughout a basin or streamflow measurements on tributary streams. The orthogonal variables are then used to create a [multiple linear regression](https://github.com/usbr/PyForecast/wiki/Stats#multiple-linear-regression) model for predicting future streamflow volumes.  PyForecast's application of principal components is described below.
 
 When a user elects to generate a principal components forecast, the program evaluates each model iteration by doing the following:
 
