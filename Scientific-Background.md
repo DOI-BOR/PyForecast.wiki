@@ -62,7 +62,9 @@ The AO describes the state of atmospheric circulation over the arctic. According
 ![Positive AO impacts on United States.](https://github.com/usbr/PyForecast/blob/master/Resources/Documentation/Pictures/AO_WARM_2.gif)
 
 _ Images from National Geographic Magazine, March 2000; Sources: Doug Martinson, Wieslaw Maslowski, David Thompson, and John M. Wallace, via [North Carolina Climate Office](https://climate.ncsu.edu/climate/patterns/nao)_
-_### Madden-Julian Oscillation (MJO)_
+
+### Madden-Julian Oscillation (MJO)
+According to [(Gottschalk, 2015)](https://www.climate.gov/news-features/blogs/enso/what-mjo-and-why-do-we-care) _...[The MJO] can have dramatic impacts in the mid-latitudes. Several times a year the MJO is a strong contributor to various extreme events in the United States, including Arctic air outbreaks during the winter months across the central and eastern portions of the United States._ Similar to ENSO, the MJO occurs in the tropics.  However, the MJO is transient whereas ENSO is stationary, and the MJO occurs over shorter periods than the seasonal ENSO.
 
 ### Palmer Drought Severity Index (PDSI)
 PDSI is a general indicator of how wet or dry a region is over long-term periods.  It is based on temperature data and a water balance model.  According to [Dai, Aiguo & National Center for Atmospheric Research Staff (Eds), 2017](https://climatedataguide.ucar.edu/climate-data/palmer-drought-severity-index-pdsi) "Monthly PDSI values do not capture droughts on time scales less than about 12 months."
