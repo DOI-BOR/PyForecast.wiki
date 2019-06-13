@@ -21,7 +21,7 @@ Develop and analyze high-performing seasonal streamflow forecasts using PyForeca
         - [Streamflow](https://github.com/usbr/PyForecast/wiki/Datasets#streamflow)
         - [Soil Moisture](https://github.com/usbr/PyForecast/wiki/Datasets#soil-moisture)
         - [Climatic Indices and Teleconnections](https://github.com/usbr/PyForecast/wiki/Datasets#climatic-indices-and-teleconnections)
-    - [Statistical Methodologies](https://github.com/usbr/PyForecast/wiki/Stats)
+    - [Model Creation](https://github.com/usbr/PyForecast/wiki/Stats)
         - [Brute Force Selection](https://github.com/usbr/PyForecast/wiki/Stats#brute-force-model-evaluation)
         - [Parallelized Sequential Selection](https://github.com/usbr/PyForecast/wiki/Stats#parallelized-sequential-selection)
         - [Multiple Linear Regression](https://github.com/usbr/PyForecast/wiki/Stats#multiple-linear-regression)
