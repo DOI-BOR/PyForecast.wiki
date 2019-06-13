@@ -46,7 +46,7 @@ Each of Reclamation's regions maintains its own streamflow database.
 [Pacific Northwest Region](https://www.usbr.gov/pn/hydromet/select.html)
 
   
-## Climatic Indices
+## Climatic Indices and Teleconnections
 ### El Niño Southern Oscillation (ENSO)
 
 Indicators of the ENSO have shown value in forecasting in the Western United States [(NRCS, 2011)](https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba). ENSO has been shown to impact winter precipitation and air temperature, with general patterns shown in the figure below. Typically, La Niña years result in colder, wetter winters for the Northwest, and El Niño years result in wetter winters in Southwest and warmer winters in the Northwest. These impacts may result in snowpack accumulation trends for Western US basins.
@@ -56,12 +56,13 @@ Indicators of the ENSO have shown value in forecasting in the Western United Sta
 _ENSO impacts to U.S. winter jet stream and climate.  From [(NOAA, 2019).](https://www.climate.gov/news-features/featured-images/how-el-ni%C3%B1o-and-la-ni%C3%B1a-affect-winter-jet-stream-and-us-climate)_
 
 ### Arctic Oscillation (AO)
-The AO describes the state of atmospheric circulation over the arctic. According to [the North Carolina Climate Office](https://climate.ncsu.edu/climate/patterns/nao), positive AO is associated with warmer winters in the United States, whereas colder winters arrive with negative AO.
+The AO describes the state of atmospheric circulation over the arctic. According to [the North Carolina Climate Office](https://climate.ncsu.edu/climate/patterns/nao), positive AO is associated with warmer winters in the United States, whereas colder winters arrive with negative AO.  Data are available through the [Climate Prediction Center.](https://www.cpc.ncep.noaa.gov/products/precip/CWlink/daily_ao_index/ao.shtml)
 
 ![Negative AO impacts on United States.](https://github.com/usbr/PyForecast/blob/master/Resources/Documentation/Pictures/AO_COLD_2.gif)
 ![Positive AO impacts on United States.](https://github.com/usbr/PyForecast/blob/master/Resources/Documentation/Pictures/AO_WARM_2.gif)
- 
-### Madden-Julian Oscillation (MJO)
+
+_ Images from National Geographic Magazine, March 2000; Sources: Doug Martinson, Wieslaw Maslowski, David Thompson, and John M. Wallace, via [North Carolina Climate Office](https://climate.ncsu.edu/climate/patterns/nao)_
+_### Madden-Julian Oscillation (MJO)_
 
 ### Palmer Drought Severity Index (PDSI)
 PDSI is a general indicator of how wet or dry a region is over long-term periods.  It is based on temperature data and a water balance model.  According to [Dai, Aiguo & National Center for Atmospheric Research Staff (Eds), 2017](https://climatedataguide.ucar.edu/climate-data/palmer-drought-severity-index-pdsi) "Monthly PDSI values do not capture droughts on time scales less than about 12 months."
