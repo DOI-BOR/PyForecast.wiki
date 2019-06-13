@@ -41,7 +41,6 @@ Some state agencies also perform snow surveys, including:
 ## Streamflow
 ### USGS
 ### Bureau of Reclamation
-## Soil Moisture
 
 Each of Reclamation's regions maintains its own streamflow database.  
 
@@ -49,6 +48,7 @@ Each of Reclamation's regions maintains its own streamflow database.
 
 [Pacific Northwest Region](https://www.usbr.gov/pn/hydromet/select.html)
 
+## Soil Moisture
   
 ## Climatic Indices and Teleconnections
 A number of teleconnections impact weather in the Western U.S., and may prove useful for seasonal statistical forecasting.  Indices of the El Niño Southern Oscillation have been shown to provide predictive skill in the Klamath basin in Oregon [(Kennedy et al., 2009).](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.177.2614&rep=rep1&type=pdf) Brief descriptions of teleconnections and indices pertinent to Western U.S. weather and climate appear below.
