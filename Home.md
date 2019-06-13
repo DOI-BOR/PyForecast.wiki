@@ -31,6 +31,7 @@ Develop and analyze high-performing seasonal streamflow forecasts using PyForeca
         - Gaussian Process Regression (In Development)
         - LASSO Regression (In Development)
         - [Data Transformations](https://github.com/usbr/PyForecast/wiki/Stats#data-transformations)
+        - [Data filling and interpolation](https://github.com/usbr/PyForecast/wiki/Stats#data-filling-and-interpolation)
     - [Uncertainty and Forecast Distribution](https://github.com/usbr/PyForecast/wiki/Uncertainty)
         - [Normal Distribution](https://github.com/usbr/PyForecast/wiki/Uncertainty#normal-distribution)
         - [Student's t Distribution](https://github.com/usbr/PyForecast/wiki/Uncertainty#students-t-distribution)
