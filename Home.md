@@ -4,15 +4,16 @@
 Develop and analyze high-performing seasonal streamflow forecasts using PyForecast, developed by Reclamation's Great Plains Region. PyForecast takes advantage of multi-threading and multiple processor cores to analyze thousands of forecasts in minutes using cutting-edge statistical techniques. 
 
 ## Table of Contents
-- [Installation & Updates](https://github.com/usbr/PyForecast/wiki/InstallUpdates)
-- [Software Overview](https://github.com/usbr/PyForecast/wiki/Overview)
-    - [Summary Tab](https://github.com/usbr/PyForecast/wiki/Overview#summary-tab)
-    - [Stations Tab](https://github.com/usbr/PyForecast/wiki/Overview#stations-tab)
-    - [Data Tab](https://github.com/usbr/PyForecast/wiki/Overview#data-tab)
-    - [Forecast Options Tab](https://github.com/usbr/PyForecast/wiki/Overview#forecast-options-tab)
-    - [Regression Tab](https://github.com/usbr/PyForecast/wiki/Overview#regression-tab)
-    - [Density Analysis Tab](https://github.com/usbr/PyForecast/wiki/Overview#density-analysis-tab)
-- [Example Forecast Development](https://github.com/usbr/PyForecast/wiki/ExampleForecast)
+Users Manual
+    - [Installation & Updates](https://github.com/usbr/PyForecast/wiki/InstallUpdates)
+    - [Software Overview](https://github.com/usbr/PyForecast/wiki/Overview)
+        - [Summary Tab](https://github.com/usbr/PyForecast/wiki/Overview#summary-tab)
+        - [Stations Tab](https://github.com/usbr/PyForecast/wiki/Overview#stations-tab)
+        - [Data Tab](https://github.com/usbr/PyForecast/wiki/Overview#data-tab)
+        - [Forecast Options Tab](https://github.com/usbr/PyForecast/wiki/Overview#forecast-options-tab)
+        - [Regression Tab](https://github.com/usbr/PyForecast/wiki/Overview#regression-tab)
+        - [Density Analysis Tab](https://github.com/usbr/PyForecast/wiki/Overview#density-analysis-tab)
+    - [Example Forecast Development](https://github.com/usbr/PyForecast/wiki/ExampleForecast)
 - [Scientific Background](https://github.com/usbr/PyForecast/wiki/Scientific-Background)
     - [Datasets](https://github.com/usbr/PyForecast/wiki/Datasets)
         - [Snow Water Equivalent (SWE)](https://github.com/usbr/PyForecast/wiki/Datasets#snow-water-equivalent-swe)
