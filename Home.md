@@ -29,6 +29,7 @@ Develop and analyze high-performing seasonal streamflow forecasts using PyForeca
         - [Z Score Regression](https://github.com/usbr/PyForecast/wiki/Stats#z-score-regression)
         - General Regression Neural Network (In Development)
         - Gaussian Process Regression (In Development)
+        - [Data Transformations](https://github.com/usbr/PyForecast/wiki/Stats#data-transformations)
     - [Uncertainty and Forecast Distribution](https://github.com/usbr/PyForecast/wiki/Uncertainty)
 - Appendices
     - [PyForecast Data Loaders](https://github.com/usbr/PyForecast/wiki/DataLoaders)
