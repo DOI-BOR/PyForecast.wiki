@@ -56,7 +56,11 @@ Indicators of the ENSO have shown value in forecasting in the Western United Sta
 _ENSO impacts to U.S. winter jet stream and climate.  From [(NOAA, 2019).](https://www.climate.gov/news-features/featured-images/how-el-ni%C3%B1o-and-la-ni%C3%B1a-affect-winter-jet-stream-and-us-climate)_
 
 ### Arctic Oscillation (AO)
+The AO describes the state of atmospheric circulation over the arctic. According to [the North Carolina Climate Office](https://climate.ncsu.edu/climate/patterns/nao), positive AO is associated with warmer winters in the United States, whereas colder winters arrive with negative AO.
 
+![Negative AO impacts on United States.](https://github.com/usbr/PyForecast/blob/master/Resources/Documentation/Pictures/AO_COLD_2.gif)
+![Positive AO impacts on United States.](https://github.com/usbr/PyForecast/blob/master/Resources/Documentation/Pictures/AO_WARM_2.gif)
+ 
 ### Madden-Julian Oscillation (MJO)
 
 ### Palmer Drought Severity Index (PDSI)
