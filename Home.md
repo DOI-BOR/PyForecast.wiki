@@ -4,7 +4,7 @@
 Develop and analyze high-performing seasonal streamflow forecasts using PyForecast, developed by Reclamation's Great Plains Region. PyForecast takes advantage of multi-threading and multiple processor cores to analyze thousands of forecasts in minutes using cutting-edge statistical techniques. 
 
 ## Table of Contents
-Users Manual
+- Users Manual
     - [Installation & Updates](https://github.com/usbr/PyForecast/wiki/InstallUpdates)
     - [Software Overview](https://github.com/usbr/PyForecast/wiki/Overview)
         - [Summary Tab](https://github.com/usbr/PyForecast/wiki/Overview#summary-tab)
