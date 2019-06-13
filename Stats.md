@@ -1,4 +1,4 @@
-# Statistical Methodologies
+# Model Creation
 
 PyForecast uses a variety of modern statistical concepts to generate relevant and powerful statistical models. The following section describes the major statistical concepts in detail.
 
