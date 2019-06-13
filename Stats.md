@@ -19,6 +19,7 @@ More recent improvements to statistical seasonal forecasting are described in [(
 
 ### Multiple Linear Regression
 
+According to 
 If the user is generating forecast equations using the Multiple Linear Regression section of the Regression Tab, then the program evaulates each model iteration using a standard least-squares regression of predictors against the predictand. The procedure, which incorporates cross-validation, is detailed below. 
 
 The program starts with an array of predictor and predictand data, for example:
