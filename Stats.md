@@ -54,6 +54,7 @@ The program computes the coefficient and intercept as follows:
 ![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/pcaMath.PNG)
 
 ### Z Score Regression
+Z-score regression creates composite predictor variables for [multiple linear regression](https://github.com/usbr/PyForecast/wiki/Stats#multiple-linear-regression) by scaling individual predictors by the mean and standard deviation, and weighting the individuals by the coefficient of determination (r-squared). This method allows for the use of stations with missing data within the historical record.  PyForecast's implementation of Z-score regression appears below. 
 
 When a user elects to generate a Z-score Regression, the program evaluates each model iteration by doing the following (Largely follows the z-Score technique in the [VIPER Technical Note](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/technotes/Tech_note_statistical_techniques_in_Viper.pdf)).
 
