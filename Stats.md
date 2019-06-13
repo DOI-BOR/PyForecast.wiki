@@ -19,7 +19,12 @@ More recent improvements to statistical seasonal forecasting are described in [(
 
 ### Multiple Linear Regression
 
-According to 
+According to [(Rencher and Schaalje, 2008)](http://www.utstat.toronto.edu/~brunner/books/LinearModelsInStatistics.pdf), a linear regression model describes the relationship between a dependent or response variable and an independent or predictor variable. Key assumptions of linear regression are that the model is linear, and certain assumptions about error distributions.  
+
+When a response variable is influenced by multiple predictor variables, multiple linear regression is used. Multiple linear regression relates several predictor variables to a single response variables, again with the assumptions of error distributions and linearity.
+
+Streamflow forecasters typically utilize multiple linear regression models to predict future events.  Extensive [datasets](https://github.com/usbr/PyForecast/wiki/Scientific-Background#datasets) exist describing the conditions within the non-homogenous watersheds we forecast, limiting the usefulness of simple linear regression. PyForecast's application of multiple linear regression is described below.
+
 If the user is generating forecast equations using the Multiple Linear Regression section of the Regression Tab, then the program evaulates each model iteration using a standard least-squares regression of predictors against the predictand. The procedure, which incorporates cross-validation, is detailed below. 
 
 The program starts with an array of predictor and predictand data, for example:
