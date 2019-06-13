@@ -14,7 +14,7 @@ Develop and analyze high-performing seasonal streamflow forecasts using PyForeca
         - [Regression Tab](https://github.com/usbr/PyForecast/wiki/Overview#regression-tab)
         - [Density Analysis Tab](https://github.com/usbr/PyForecast/wiki/Overview#density-analysis-tab)
     - [Example Forecast Development](https://github.com/usbr/PyForecast/wiki/ExampleForecast)
-- [Scientific Background](https://github.com/usbr/PyForecast/wiki/Scientific-Background)
+- Scientific Background
     - [Datasets](https://github.com/usbr/PyForecast/wiki/Datasets)
         - [Snow Water Equivalent (SWE)](https://github.com/usbr/PyForecast/wiki/Datasets#snow-water-equivalent-swe)
         - [Precipitation](https://github.com/usbr/PyForecast/wiki/Datasets#precipitation)
