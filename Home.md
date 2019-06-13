@@ -18,7 +18,7 @@ Develop and analyze high-performing seasonal streamflow forecasts using PyForeca
     - [Datasets](https://github.com/usbr/PyForecast/wiki/Datasets)
         - [Snow Water Equivalent (SWE)](https://github.com/usbr/PyForecast/wiki/Datasets#snow-water-equivalent-swe)
         - [Precipitation](https://github.com/usbr/PyForecast/wiki/Datasets#precipitation)
-        - [Precipitation](https://github.com/usbr/PyForecast/wiki/Datasets#air-temperature)
+        - [Air temperature](https://github.com/usbr/PyForecast/wiki/Datasets#air-temperature)
         - [Streamflow](https://github.com/usbr/PyForecast/wiki/Datasets#streamflow)
         - [Soil Moisture](https://github.com/usbr/PyForecast/wiki/Datasets#soil-moisture)
         - [Climatic Indices and Teleconnections](https://github.com/usbr/PyForecast/wiki/Datasets#climatic-indices-and-teleconnections)
