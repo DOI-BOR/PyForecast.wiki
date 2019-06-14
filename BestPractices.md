@@ -10,6 +10,11 @@ However, it may be useful to eliminate related but not identical variables [(Hel
 Stationarity?
 
 ### Should I use future variables?
+Historically, Reclamation used future variables in its forecast regressions.  Models were trained using, for example, April through July accumulated precipitation for the forecasted year. This requires forecasters to predict accumulated precipitation for forecasting.  [Garen (1992)](https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290733-9496%281992%29118%3A6%28654%29) examined this practice at Anderson Ranch Dam on the South Fork Boise River. Garen found that using only data known at forecast time improved forecast accuracy.   It is likely that using future variables decreases the prediction interval due to the significant uncertainty associated with predicting accumulated precipitation.
+
+Because spring and summer precipitation can be an important component of runoff in the Western US, we suggest incorporating [teleconnection indicators](https://github.com/usbr/PyForecast/wiki/Datasets#climatic-indices-and-teleconnections) into PyForecast models.
+
+### Should models maintain variables from month to month for forecast consistency?
 
 ## Model building
 
