@@ -1,12 +1,12 @@
 ## Example Forecast Development
 
-The following section details the process of developing forecast equations for Inflows into Gibson Reservoir, near Augusta, MT. 
+The following section details the process of developing forecast equations for Inflows into Gibson Reservoir, near Augusta, MT. Gibson Reservoir is located at the confluence of the North Fork and South Fork Sun River on the Front Range of Montana.  Inflow is primarily from snowmelt runoff and spring/early summer upslope precipitation.  No depletions exist upstream of Gibson Reservoir. Much of the basin is within the Bob Marshall Wilderness, leaving us few point measurements of snowpack, precipitation, and air temperature within the basin.
 
 ### Find Datasets near the Sun Watershed
 
 We'll begin the forecast development by finding relevant datasets using the Stations Tab.
 
-Use the map to navigate the to Sun Basin, which is directly West of Augusta, MT.
+Use the map to navigate the to Sun Basin, which is directly west of Augusta, MT.
 
 ![](https://raw.githubusercontent.com/usbr/PyForecast/master/Resources/Documentation/Pictures/bigHoleStationsTab.PNG)
 
