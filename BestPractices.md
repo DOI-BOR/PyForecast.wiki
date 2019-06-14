@@ -3,8 +3,9 @@
 ### Which data should I include?
 A primary goal behind PyForecast development is to eliminate unnecessary subjectivity and use reproducible, statistically defensible methods for forecast development.  To this end, PyForecast uses a search algorithm to determine "best" forecasting models. Also, [DelSole and Shukla, 2009](http://journals.ametsoc.org/doi/abs/10.1175/2008JCLI2414.1) discovered that variable pre-screening based on correlation with a prediction variable can result in model bias and artificial skill. We recommend erring toward inclusiveness rather than eliminating variables based on subjectivity.
 
-However, it may be useful to eliminate related but not identical variables [(Helsel and Hirsch, 2002)](http://water.usgs.gov/pubs/twri/twri4a3/).  For example, air temperature and dewpoint temperature may describe nearly the same relationship but are slightly different.
-   
+However, it may be useful to eliminate related but not identical variables [(Helsel and Hirsch, 2002)](http://water.usgs.gov/pubs/twri/twri4a3/).  For example, air temperature and dewpoint temperature may describe nearly the same relationship but are slightly different. Variables should also be selected based upon physical meaningfulness to avoid spurious correlations.
+
+It should be noted that [NRCS (2011)](https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba) recommends subjective variable selection based on "the hydrologist’s judgment and input from the State Program staff." PyForecast strives to reduce subjectivity as much as possible, and ensure reproducible forecasts.  For this reason, PyForecast uses a [kernel density estimation](https://github.com/usbr/PyForecast/wiki/Uncertainty#composite-distribution-using-kernel-density-estimation-kde) technique to combine forecast models and avoid subjective selection of a single model. 
 
 ### How many years of data should I use?
 [NRCS (2011)](https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba) recommends the use of at least 10 years of data for forecast generation. As the SNOTEL SWE dataset period of record increases, one unresolved question is whether the full period of record should be used or just the most recent period representing current climatology and basin land use/land cover. PyForecast models assume stationarity, and this assumption is likely not valid [(Milly et al., 2008)](http://www.sciencemag.org/cgi/doi/10.1126/science.1151915). [Pagano and Garen (2005) ](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/Pagano_and_Garen_JHM_2005.pdf) found decadal differences in streamflow variability and persistance. It may be useful to investigate models using decadal teleconnections, such as the Pacific Decadal Oscillation, and varying data lengths.  It may also be useful to update models on an annual basis.
@@ -27,6 +28,8 @@ Because spring and summer precipitation can be an important component of runoff 
 ### What cross-validation method should I use?
 
 ## Probability density functions
+
+### Should I modify my median forecast subjectively?
 
 ### How many models should I include in my density analysis?
 
