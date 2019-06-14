@@ -1,22 +1,26 @@
 # Forecasting Best Practices
-
-## Which data should I include?
+## Data 
+### Which data should I include?
 closely related variables?
 
-## How many years of data should I use?
+### How many years of data should I use?
 Stationarity?
 
-## Should I create a new model every year?
+### Should I use future variables?
 
-## How do I know if my assumption of linearity is true?
+## Model building
 
-## Which regression technique should I select?
+### Should I create a new model every year?
 
-## Which model skill metric should I use?
+### How do I know if my assumption of linearity is true?
 
-## What cross-validation method should I use?
+### Which regression technique should I select?
 
-## Density Analysis
+### Which model skill metric should I use?
+
+### What cross-validation method should I use?
+
+## Probability Density Functions
 
 ### How many models should I include in my density analysis?
 
