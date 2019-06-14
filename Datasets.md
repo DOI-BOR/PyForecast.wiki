@@ -49,7 +49,8 @@ Each of Reclamation's regions maintains its own streamflow database.
 [Pacific Northwest Region](https://www.usbr.gov/pn/hydromet/select.html)
 
 ## Soil Moisture
-  
+Antecedent soil moisture can impact runoff (e.g., [Penna et al., 2011](https://www.hydrol-earth-syst-sci.net/15/689/2011/hess-15-689-2011.pdf)).  NRCS measures soil moisture through its [Soil Climate Analysis Network (SCAN)](https://www.wcc.nrcs.usda.gov/about/mon_scan.html) at depths of 2, 4, 8, 20, and 40 inches. Because soil moisture can impact runoff, soil moisture measurements may prove useful for forecasting streamflow volumes.
+
 ## Climatic Indices and Teleconnections
 A number of teleconnections impact weather in the Western U.S., and may prove useful for seasonal statistical forecasting.  Indices of the El Niño Southern Oscillation have been shown to provide predictive skill in the Klamath basin in Oregon [(Kennedy et al., 2009).](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.177.2614&rep=rep1&type=pdf) Brief descriptions of teleconnections and indices pertinent to Western U.S. weather and climate appear below.
 
