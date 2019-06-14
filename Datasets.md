@@ -107,7 +107,7 @@ PDSI is a general indicator of how wet or dry a region is over long-term periods
 
 ## References
 
-Carroll, T., Cline, D., Olheiser, C., Rost, A., Nilsson, A., Fall, G., … Li, L. (n.d.). NOAA’S NATIONAL SNOW ANALYSES. 14.
+Carroll, T., Cline, D., Olheiser, C., Rost, A., Nilsson, A., Fall, G., … Li, L. (2006). NOAA’S NATIONAL SNOW ANALYSES. 14.
 Daly, C., Neilson, R. P., & Phillips, D. L. (1994). A Statistical-Topographic Model for Mapping Climatological Precipitation over Mountainous Terrain. Journal of Applied Meteorology, 33(2), 140–158. https://doi.org/10.1175/1520-0450(1994)033<0140:ASTMFM>2.0.CO;2
 
 Natural Resources Conservation Service, U. S. D. of A. (2011). Part 622 Snow Survey and Water Supply Forecasting, Chapter 7: Water Supply Forecasting. In National Engineering Handbook (Amendment 41, p. 13). Retrieved from https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba
