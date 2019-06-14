@@ -39,9 +39,16 @@ Both gridded and point measurements of precipitation and air temperature may pro
 Station measurements of precipitation and air temperature are available through the National Climatic Data Center ([NCDC](https://www.ncdc.noaa.gov/)) and [NRCS](https://www.nrcs.usda.gov/wps/portal/wcc/home/quicklinks/imap#version=104&elements=R&networks=!&states=!&counties=!&hucs=&minElevation=&maxElevation=&elementSelectType=all&activeOnly=true&activeForecastPointsOnly=false&hucLabels=false&hucIdLabels=false&hucParameterLabels=false&stationLabels=&overlays=&hucOverlays=&basinOpacity=100&basinNoDataOpacity=100&basemapOpacity=100&maskOpacity=0&mode=data&openSections=dataElement,parameter,date,basin,elements,location,networks&controlsOpen=true&popup=&popupMulti=&base=esriNgwm&displayType=station&basinType=6&dataElement=WTEQ&depth=-8&parameter=PCTMED&frequency=DAILY&duration=I&customDuration=1&dayPart=E&year=2019&month=6&day=13&monthPart=E&forecastPubMonth=6&forecastPubDay=1&forecastExceedance=50&seqColor=1&divColor=3&scaleType=D&scaleMin=&scaleMax=&referencePeriodType=POR&referenceBegin=1981&referenceEnd=2010&minimumYears=20&hucAssociations=true&lat=50.26&lon=-119.99&zoom=4.0).
 
 ### PRISM
+
+[PRISM](http://www.prism.oregonstate.edu/), or the Parameter-elevation Regressions on Independent Slopes Model, comprises a gridded daily meteorological dataset.  Values are derived as described in ([Daly et al., 1994](https://doi.org/10.1175/1520-0450(1994)033<0140:ASTMFM>2.0.CO;2)).  PRISM data are useful for developing basin-average accumulated precipitation and air temperature, which may more accurately represent basin conditions than point measurements.
+
 ### NRCC
 
+The Northeast Regional Climate Center ([NRCC](http://www.nrcc.cornell.edu/)) also produces gridded precipitation and air temperature data.
+
 ## Streamflow
+Streamflow data are necessary both as the dependent variable and as a predictor dataset.  According to ([NRCS, 2011](https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba)), streamflow can be useful as an indicator of fall baseflow entering the winter snow accumulation season and of streamflow response in early spring.  Several state and federal agencies maintain streamflow databases.
+
 ### USGS
 
 U.S. Geological Survey (USGS) maintains the National Water Information System ([NWIS](https://waterdata.usgs.gov/nwis)), a network of around 1.9 million sites in the U.S.
