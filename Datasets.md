@@ -40,6 +40,9 @@ Some state agencies also perform snow surveys, including:
 ### NRCC
 ## Streamflow
 ### USGS
+
+U.S. Geological Survey (USGS) maintains the National Water Information System ([NWIS](https://waterdata.usgs.gov/nwis)), a network of around 1.9 million sites in the U.S.
+
 ### Bureau of Reclamation
 
 Each of Reclamation's regions maintains its own streamflow database.  
@@ -47,6 +50,19 @@ Each of Reclamation's regions maintains its own streamflow database.
 [Great Plains Region](https://www.usbr.gov/gp/hydromet/)-Reclamation typically forecasts inflows to its reservoirs.  Great Plains region calculates [daily reservoir inflow](https://www.usbr.gov/gp/hydromet/inflow.html) using a mass-balance approach, where inflow is equal to daily outflow minus daily change in reservoir storage. Therefore, calculated reservoir inflow is net gain, including evaporation and reservoir seepage.  
 
 [Pacific Northwest Region](https://www.usbr.gov/pn/hydromet/select.html)
+
+### State of Colorado
+
+The State of Colorado maintains a streamflow database [here.](https://dwr.state.co.us/Surfacewater/default.aspx)
+
+### State of Oregon
+
+The [Oregon Water Resources Department (OWRD)](https://apps.wrd.state.or.us/apps/sw/hydro_near_real_time/) maintains a streamflow database.
+
+### State of Wyoming
+
+The State of Wyoming maintains a database of surface water measurements.  Data can be accessed through the [State Engineer's Office.](http://seoflow.wyo.gov/)
+
 
 ## Soil Moisture
 Antecedent soil moisture can impact runoff (e.g., [Penna et al., 2011](https://www.hydrol-earth-syst-sci.net/15/689/2011/hess-15-689-2011.pdf)).  NRCS measures soil moisture through its [Soil Climate Analysis Network (SCAN)](https://www.wcc.nrcs.usda.gov/about/mon_scan.html) at depths of 2, 4, 8, 20, and 40 inches. Because soil moisture can impact runoff, soil moisture measurements may prove useful for forecasting streamflow volumes.
