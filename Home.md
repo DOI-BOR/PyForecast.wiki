@@ -13,6 +13,7 @@ Develop and analyze high-performing seasonal streamflow forecasts using PyForeca
         - [Forecast Options Tab](https://github.com/usbr/PyForecast/wiki/Overview#forecast-options-tab)
         - [Regression Tab](https://github.com/usbr/PyForecast/wiki/Overview#regression-tab)
         - [Density Analysis Tab](https://github.com/usbr/PyForecast/wiki/Overview#density-analysis-tab)
+    - [PyForecast Best Practices](https://github.com/usbr/PyForecast/wiki/BestPractices)
     - [Example Forecast Development](https://github.com/usbr/PyForecast/wiki/ExampleForecast)
 - Scientific Background
     - [Datasets](https://github.com/usbr/PyForecast/wiki/Datasets)
