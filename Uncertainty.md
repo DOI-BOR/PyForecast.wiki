@@ -1,4 +1,4 @@
-# Uncertainty
+# Forecast Uncertainty and Prediction Intervals
 
 Modeled forecasts of streamflow volume are typically the median, or a point estimate of future volume.  However, the median value lacks the reliability of the estimate.  According to [(Helsel and Hirsch, 2002)](http://water.usgs.gov/pubs/twri/twri4a3/) interval estimates describe the probability of containing the true population value.  Confidence intervals describe the likelihood that the interval contains the true population value, whereas prediction intervals describe the likelihood that a single data point with specified magnitude comes from the population under study.
 
