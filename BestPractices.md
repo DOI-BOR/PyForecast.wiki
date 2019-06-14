@@ -17,6 +17,8 @@ Because spring and summer precipitation can be an important component of runoff 
 
 ### Should models maintain variables from month to month for forecast consistency?
 
+[NRCS (2011)](https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba) states that "Month-to-month consistency in variable usage is important so that forecast changes during the season reflect hydrometeorological conditions and are not just statistical noise caused by changing predictor variables. Due to PyForecast's [kernel density estimation](https://github.com/usbr/PyForecast/wiki/Uncertainty#composite-distribution-using-kernel-density-estimation-kde) technique, model and specific variable selection is not as important for the final forecast and density function.  Also, maintaining variables throughout the season may reduce forecast skill by eliminating data that has skill at different periods. For example, a low-elevation SNOTEL station may provide useful information on March 1 but be melted out by April 1.  Finally, this may be a form of anchoring bias [(Tversky and Kahneman, 1974).](http://psiexp.ss.uci.edu/research/teaching/Tversky_Kahneman_1974.pdf), where people may make insufficient adjustment from the initial estimate to arrive at their final answer.
+
 ## Model building
 
 ### How do I know if my assumption of linearity is true?
