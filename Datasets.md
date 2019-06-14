@@ -110,13 +110,14 @@ PDSI is a general indicator of how wet or dry a region is over long-term periods
 Carroll, T., Cline, D., Olheiser, C., Rost, A., Nilsson, A., Fall, G., … Li, L. (2006). NOAA’S NATIONAL SNOW ANALYSES. 14.
 Daly, C., Neilson, R. P., & Phillips, D. L. (1994). A Statistical-Topographic Model for Mapping Climatological Precipitation over Mountainous Terrain. Journal of Applied Meteorology, 33(2), 140–158. https://doi.org/10.1175/1520-0450(1994)033<0140:ASTMFM>2.0.CO;2
 
-Natural Resources Conservation Service, U. S. D. of A. (2011). Part 622 Snow Survey and Water Supply Forecasting, Chapter 7: Water Supply Forecasting. In National Engineering Handbook (Amendment 41, p. 13). Retrieved from https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba
-
-Penna, D., Tromp-van Meerveld, H. J., Gobbi, A., Borga, M., & Dalla Fontana, G. (2011). The influence of soil moisture on threshold runoff generation processes in an alpine headwater catchment. Hydrology and Earth System Sciences, 15(3), 689–702. https://doi.org/10.5194/hess-15-689-2011
-
 [Dai, Aiguo & National Center for Atmospheric Research Staff (Eds)](https://climatedataguide.ucar.edu/climate-data/palmer-drought-severity-index-pdsi). Last modified 12 Jul 2017. "The Climate Data Guide: Palmer Drought Severity Index (PDSI)." Retrieved from https://climatedataguide.ucar.edu/climate-data/palmer-drought-severity-index-pdsi.
 
 Kennedy, A. M., Garen, D. C., & Koch, R. W. (2009). The association between climate teleconnection indices and Upper Klamath seasonal streamflow: Trans-Niño Index. Hydrological Processes, 23(7), 973–984. https://doi.org/10.1002/hyp.7200
 
 Lindsay, R. (2017, September 18). How El Niño and La Niña affect the winter jet stream and U.S. climate. Retrieved June 11, 2019, from https://www.climate.gov/news-features/featured-images/how-el-ni%C3%B1o-and-la-ni%C3%B1a-affect-winter-jet-stream-and-us-climate
+Natural Resources Conservation Service, U. S. D. of A. (2011). Part 622 Snow Survey and Water Supply Forecasting, Chapter 7: Water Supply Forecasting. In National Engineering Handbook (Amendment 41, p. 13). Retrieved from https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba
+
+Penna, D., Tromp-van Meerveld, H. J., Gobbi, A., Borga, M., & Dalla Fontana, G. (2011). The influence of soil moisture on threshold runoff generation processes in an alpine headwater catchment. Hydrology and Earth System Sciences, 15(3), 689–702. https://doi.org/10.5194/hess-15-689-2011
+
+
 
