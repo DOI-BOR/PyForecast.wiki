@@ -30,14 +30,17 @@ Some state agencies also perform snow surveys, including:
 ### SNODAS
 [SNODAS](https://www.nohrsc.noaa.gov/nsa/) is a gridded product which blends remotely sensed and modeled snowpack data, as described in [(Carroll et al., 2006).](https://www.nohrsc.noaa.gov/technology/pdf/WSC_2006.pdf) PyForecast currently does not have the ability to incorporate SNODAS data in its forecasts.  The State of Colorado's [CDSS](http://snodas.cdss.state.co.us/app/index.html) processes SNODAS grids in a manner suitable for PyForecast ingestion.
 
-## Precipitation
+## Air Temperature and Precipitation
+
+Both gridded and point measurements of precipitation and air temperature may prove useful for forecasting streamflow.  According to ([NRCS, 2011](https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba)), air temperature may indicate the acceleration or delay of snowmelt, and precipitation is directly related to runoff. Typically, these variables are accumulated over a specified timeframe.  For example, a forecaster may use mean winter air temperature and accumulated spring precipitation.
+
 ### Station Measurements
+
+Station measurements of precipitation and air temperature are available through the National Climatic Data Center ([NCDC](https://www.ncdc.noaa.gov/)) and [NRCS](https://www.nrcs.usda.gov/wps/portal/wcc/home/quicklinks/imap#version=104&elements=R&networks=!&states=!&counties=!&hucs=&minElevation=&maxElevation=&elementSelectType=all&activeOnly=true&activeForecastPointsOnly=false&hucLabels=false&hucIdLabels=false&hucParameterLabels=false&stationLabels=&overlays=&hucOverlays=&basinOpacity=100&basinNoDataOpacity=100&basemapOpacity=100&maskOpacity=0&mode=data&openSections=dataElement,parameter,date,basin,elements,location,networks&controlsOpen=true&popup=&popupMulti=&base=esriNgwm&displayType=station&basinType=6&dataElement=WTEQ&depth=-8&parameter=PCTMED&frequency=DAILY&duration=I&customDuration=1&dayPart=E&year=2019&month=6&day=13&monthPart=E&forecastPubMonth=6&forecastPubDay=1&forecastExceedance=50&seqColor=1&divColor=3&scaleType=D&scaleMin=&scaleMax=&referencePeriodType=POR&referenceBegin=1981&referenceEnd=2010&minimumYears=20&hucAssociations=true&lat=50.26&lon=-119.99&zoom=4.0).
+
 ### PRISM
 ### NRCC
-## Air Temperature
-### Station Measurements
-### PRISM
-### NRCC
+
 ## Streamflow
 ### USGS
 
