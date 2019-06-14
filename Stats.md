@@ -124,9 +124,11 @@ No data transformations are currently used or available within PyForecast.  Acco
 
 ## Model skill metrics
 
-### Cross-validated, adjusted R-squared
+### Adjusted R-squared
 
-### Cross-validated, adjusted Nash-Sutcliffe Efficiency
+The r-squared value, or coefficient of determination, is defined by the regression sum of squares divided by the total sum of squares.  R-squared therefore indicates the proportion of variation in the response variable described by the model [(Rencher and Schaalje, 2008)](http://www.utstat.toronto.edu/~brunner/books/LinearModelsInStatistics.pdf).
+
+### Nash-Sutcliffe Efficiency
 
 ### Root mean squared error
 
