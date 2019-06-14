@@ -7,7 +7,7 @@ However, it may be useful to eliminate related but not identical variables [(Hel
    
 
 ### How many years of data should I use?
-Stationarity?
+[NRCS (2011)](https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba) recommends the use of at least 10 years of data for forecast generation. As the SNOTEL SWE dataset period of record increases, one unresolved question is whether the full period of record should be used or just the most recent period representing current climatology and basin land use/land cover. PyForecast models assume stationarity, and this assumption is likely not valid [(Milly et al., 2008)](http://www.sciencemag.org/cgi/doi/10.1126/science.1151915). [Pagano and Garen (2005) ](https://www.wcc.nrcs.usda.gov/ftpref/downloads/factpub/wsf/Pagano_and_Garen_JHM_2005.pdf) found decadal differences in streamflow variability and persistance. It may be useful to investigate models using decadal teleconnections, such as the Pacific Decadal Oscillation, and varying data lengths.  It may also be useful to update models on an annual basis.
 
 ### Should I use future variables?
 Historically, Reclamation used future variables in its forecast regressions.  Models were trained using, for example, April through July accumulated precipitation for the forecasted year. This requires forecasters to predict accumulated precipitation for forecasting.  [Garen (1992)](https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290733-9496%281992%29118%3A6%28654%29) examined this practice at Anderson Ranch Dam on the South Fork Boise River. Garen found that using only data known at forecast time improved forecast accuracy.   It is likely that using future variables decreases the prediction interval due to the significant uncertainty associated with predicting accumulated precipitation.
@@ -17,8 +17,6 @@ Because spring and summer precipitation can be an important component of runoff 
 ### Should models maintain variables from month to month for forecast consistency?
 
 ## Model building
-
-### Should I create a new model every year?
 
 ### How do I know if my assumption of linearity is true?
 
