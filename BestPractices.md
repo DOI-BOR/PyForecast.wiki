@@ -20,7 +20,7 @@ Stationarity?
 
 ### What cross-validation method should I use?
 
-## Probability Density Functions
+## Probability density functions
 
 ### How many models should I include in my density analysis?
 
