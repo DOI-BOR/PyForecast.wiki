@@ -23,7 +23,14 @@ Because spring and summer precipitation can be an important component of runoff 
 
 ### How do I know if my assumption of linearity is true?
 
+The assumption of linearity can be tested by examining scatterplots of residuals vs predicted values.  According to [Helsel and Hirsch (2002) ](http://water.usgs.gov/pubs/twri/twri4a3/), problems will manifest in this plot through curvature or heteroscedasticity. Probability plots (quantiles vs residuals) may also be useful for verifying assumption of normality. Data transformations may correct these issues. 
+
 ### Which regression technique should I select?
+Both [PCA](https://github.com/usbr/PyForecast/wiki/Stats#principal-components-regression) and [Z-score regression](https://github.com/usbr/PyForecast/wiki/Stats#z-score-regression) have benefits.  Principal components creates orthogonal variables, which may be useful for correcting for multicollinearity.  Data useful for streamflow forecasting can frequently have this issue.
+
+Z-score regression is useful for building models with missing data.  It may allow for inclusion of datasets with missing or limited data, such as soil moisture.
+
+Ultimately, it may be useful to create models with both techniques and include them in the kernel density estimation.
 
 ### Which model skill metric should I use?
 
