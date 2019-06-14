@@ -24,3 +24,6 @@ One transformation of particular relevance to water resources data is the lognor
 ## Generalized linear model (GLM)-Under Construction
 
 ## Composite distribution using kernel-density estimation (KDE)
+Anecdotally, PyForecast can produce several virtually identical forecast models as measured by the selected metric of forecast skill.  These models may produce significantly different median forecast estimates.  Because we have no reason to select a particular model, PyForecast uses KDE eg., [Sheather and Jones, 1991](http://doi.wiley.com/10.1111/j.2517-6161.1991.tb01857.x) to combine forecast probability density estimates into a single probability density curve suitable for estimating forecast exceedence values.
+
+It should be noted that, currently, PyForecast does not provide any guidance on model selection for inclusion in the KDE process.  Models will typically only slightly vary in terms of predictors used.  Additional work is required to determine best practices for selecting models to include in the KDE process.
