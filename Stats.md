@@ -130,8 +130,10 @@ The r-squared value, or coefficient of determination, is defined by the regressi
 
 ### Nash-Sutcliffe Efficiency
 
-### Root mean squared error
+Nash-Sutcliffe Efficiency ([Nash and Sutcliffe, 1970](https://linkinghub.elsevier.com/retrieve/pii/0022169470902556)) is similar to the coefficient of determination in that it is calculated as the modeled sum of squares divided by the total sum of squares.  However, because the modeled sum of squares can be greater than the total sum of squares, Nash-Sutcliffe Efficiency can be below zero.  a Nash-Sutcliffe value of zero indicates the model skill is equal to predictions using the mean; values below indicate less skill and values above indicate greater skill than the mean.
 
+### Root mean squared error (RMSE)
+RMSE measures departures from actual values and is calculated as the square root of the sum of squared error divided by the number of observations [Helsel and Hirsch, 2002.](http://water.usgs.gov/pubs/twri/twri4a3/).  Smaller values describe predictions closer to the true value and are considered better. As with r-squared and Nash-Sutcliffe Efficiency, RMSE punishes models with larger departures (i.e., outliers) due to squaring of error. This is important when minimizing large errors is more important than minimizing average error.
 
 
 [Back to Home](https://github.com/usbr/PyForecast/wiki/Home)
