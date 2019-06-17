@@ -51,7 +51,13 @@ Cross-validation is a method of predicting how well a model will perform in a pr
 ## Probability density functions
 
 ### Should I modify my median forecast subjectively?
+We recommend against modifying forecasts subjectively because it may result in forecasts that are not reproducible or defensible. [Glantz (1982)](https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/WR018i001p00003) describes the potential impacts of subjectivity through a case study in the Yakima basin in 1977.  Similarly, a number of cognitive biases impact subjective forecast skill. We recommend evaluating operations based on taking forecasts at face value and examining the potential outcomes throughout the prediction interval. Rather than changing the forecast to match desired operations, operational decisions can be made managing to a inflow other than the median forecast.
 
 ### How many models should I include in my density analysis?
 
+We do not have current guidance on this subject, and plan to perform experiments to determine best practices in the density analysis arena.
+
 ### How should I select models for inclusion in my density analysis?
+
+We do not have current guidance on this subject, and plan to perform experiments to determine best practices in the density analysis arena.
+
