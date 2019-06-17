@@ -126,8 +126,7 @@ No data transformations are currently used or available within PyForecast.  Acco
 
 ### Adjusted R-squared
 
-The r-squared value, or coefficient of determination, is defined by the regression sum of squares divided by the total sum of squares.  R-squared therefore indicates the proportion of variation in the response variable described by the model [(Rencher and Schaalje, 2008)](http://www.utstat.toronto.edu/~brunner/books/LinearModelsInStatistics.pdf).
-
+The r-squared value, or coefficient of determination, is defined by the regression sum of squares divided by the total sum of squares.  R-squared therefore indicates the proportion of variation in the response variable described by the model [(Rencher and Schaalje, 2008)](http://www.utstat.toronto.edu/~brunner/books/LinearModelsInStatistics.pdf). Because R-squared increases with the number of predictors in the model without increasing skill, adjusted R-squared corrects for the number of predictors in the model.
 ### Nash-Sutcliffe Efficiency
 
 Nash-Sutcliffe Efficiency ([Nash and Sutcliffe, 1970](https://linkinghub.elsevier.com/retrieve/pii/0022169470902556)) is similar to the coefficient of determination in that it is calculated as the modeled sum of squares divided by the total sum of squares.  However, because the modeled sum of squares can be greater than the total sum of squares, Nash-Sutcliffe Efficiency can be below zero.  a Nash-Sutcliffe value of zero indicates the model skill is equal to predictions using the mean; values below indicate less skill and values above indicate greater skill than the mean.
