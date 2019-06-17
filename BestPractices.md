@@ -46,7 +46,7 @@ It is useful to understand the meaning of each of the skill metrics before deter
 Ultimately, all of these metrics are useful for model selection.  Likely a forecaster should examine all statistics, select "good" models, and include them in the KDE process.
 
 ### What cross-validation method should I use?
-
+Cross-validation is a method of predicting how well a model will perform in a predictive application. Cross validation typically divides the dataset into training values and values to be predicted. Leave one out validation uses one value to be predicted and trains on the remaining dataset.  The k-folds methods leaves either 5 or 10 out to be predicted.  Leave one out tends to be more computationally intensive than the k-folds methods.  K-folds methods may have higher bias in smaller datasets, as is found in our streamflow forecasting models datasets.  
 
 ## Probability density functions
 
