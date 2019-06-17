@@ -33,14 +33,17 @@ Z-score regression is useful for building models with missing data.  It may allo
 Ultimately, it may be useful to create models with both techniques and include them in the kernel density estimation.
 
 ### Which model skill metric should I use?
-It is useful to understand the meaning of each of the skill metrics before determining which skill metric to use.  PyForecast uses four metrics for model comparison: Root Mean Squared Error (RMSE); Mean Absolute Error (MAE); adjusted R-squared; and Mallow's Cp.  Each provides different information regarding the skill of forecast models. They are also based upon model errors or residuals.  Residuals are simply the predicted value minus the actual value.
+It is useful to understand the meaning of each of the skill metrics before determining which skill metric to use.  PyForecast uses four metrics for model comparison: Root Mean Squared Error (RMSE); Mean Absolute Error (MAE); adjusted R-squared; and Mallows' Cp.  Each provides different information regarding the skill of forecast models. They are also based upon model errors or residuals.  Residuals are simply the predicted value minus the actual value.
 
 1.  [Root mean square error:](https://github.com/usbr/PyForecast/wiki/Stats#root-mean-squared-error-rmse) RMSE is the square root of the sum of squared errors.  In ordinary least squares regression, models are built by minimizing the sum of squared errors.  For linear regression, RMSE is equal to the standard error. Because errors are squared, when minimizing sum of squared errors, models are punished for larger outliers. RMSE is useful in circumstances when forecast error of 100 KAF is more than twice as bad as forecast error of 50 KAF.
 
 2.  Mean absolute error: MAE describes the magnitude of the average forecast error. It is easily interpretable.  When comparing models, if doubling the error only doubles the impact of the error, MAE is more appropriate than RMSE.
 
-3.  [Adjusted R-squared](https://github.com/usbr/PyForecast/wiki/Stats#adjusted-r-squared):   
+3.  [Adjusted R-squared](https://github.com/usbr/PyForecast/wiki/Stats#adjusted-r-squared): Adjusted r-squared describes the amount of variance described by the model, but penalizes models with a large number of predictors.  
 
+4.  Mallows' Cp estimates the bias introduced into predicted responses by having an underspecified model [(Penn State University, 2018)](https://newonlinecourses.science.psu.edu/stat501/node/330/). Minimizing the Cp value suggests that the model is unbiased; lower values are better.
+
+Ultimately, all of these metrics are useful for model selection.  Likely a forecaster should examine all statistics, select "good" models, and include them in the KDE process.
 
 ### What cross-validation method should I use?
 
