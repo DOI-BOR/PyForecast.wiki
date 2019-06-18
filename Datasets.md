@@ -46,6 +46,10 @@ Station measurements of precipitation and air temperature are available through 
 
 The Northeast Regional Climate Center ([NRCC](http://www.nrcc.cornell.edu/)) also produces gridded precipitation and air temperature data.
 
+### AgriMet
+
+The Pacific Northwest region's AgriMet program([AgriMet](https://www.usbr.gov/pn/agrimet/)) produces station measurements and provides the weather data required to model evapotranspiration. Measurements include precipitation, air temperature, solar radiation, and wind speed.
+
 ## Streamflow
 Streamflow data are necessary both as the dependent variable and as a predictor dataset.  According to ([NRCS, 2011](https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=32039.wba)), streamflow can be useful as an indicator of fall baseflow entering the winter snow accumulation season and of streamflow response in early spring.  Several state and federal agencies maintain streamflow databases.
 
